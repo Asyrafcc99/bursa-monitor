@@ -1,0 +1,2065 @@
+{
+ "collected_at_kl": "2026-12-04T14:53+08:00",
+ "stocks": [
+  {
+   "code": "5321",
+   "name": "KEYFIELD INTERNATIONAL BHD",
+   "short": "Keyfield",
+   "sector": "OIL & GAS",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/5321",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 50365,
+    "daily_move_sd_pct": 1.68,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 1.32,
+    "prev_close": 1.34,
+    "change_pct": -1.49,
+    "day_high": 1.32,
+    "day_low": 1.32,
+    "volume": 12900,
+    "price_time_kl": "2026-12-04T14:33+08:00",
+    "currency": "MYR",
+    "spark": [
+     1.32,
+     1.32,
+     1.32
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": []
+  },
+  {
+   "code": "5255",
+   "name": "LIANSON FLEET GROUP BHD",
+   "short": "Lianson Fleet",
+   "sector": "OIL & GAS",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/5255",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 160440,
+    "daily_move_sd_pct": 1.21,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 1.32,
+    "prev_close": 1.31,
+    "change_pct": 0.76,
+    "day_high": 1.32,
+    "day_low": 1.32,
+    "volume": 2000,
+    "price_time_kl": "2026-12-04T10:00+08:00",
+    "currency": "MYR",
+    "spark": [
+     1.32,
+     1.32
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "Lianson Fleet Group acquires bulk carrier for RM66.62 mil, expands fleet - The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52S0dEcUt3bEhIWHhPSU1HeXVCNExZR0FVaWxfUGVodVU5ODBSbFBlU1hSaVNGSEU4WXVRdGxNQzlUbzNrVVNTbkhvNDZxN0RL?oc=5",
+     "published": "Thu, 03 Dec 2026 11:25:06 GMT",
+     "source": "The Edge Malaysia",
+     "tags": [
+      "Deal/Contract"
+     ]
+    },
+    {
+     "title": "Lianson Fleet acquires bulk carrier for RM66.62mil - The Star",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON20yc1VBTjZfMGNrWlphWUJYSnducktVNG5pQk5iX0FNU3hFeFZ6S25yaXVCMHA5VWRWdmFDWnNCMDVyQWRUR0dQaGI5MzNFYnIxNG4tR0M5cERkajlteGRLM1dNdHlqcFNMdEZKWWZZczljQ2NqeTdiUHVsZXBoanNRY2JTVERPZjN2RmZ1bHhidzRHUzdPd0dTOFoyMDlOS1NhSWFBX1NEWmZkemNN?oc=5",
+     "published": "Thu, 03 Dec 2026 11:16:00 GMT",
+     "source": "The Star",
+     "tags": [
+      "Deal/Contract"
+     ]
+    },
+    {
+     "title": "Lianson Fleet buys RM67m bulk carrier to diversify beyond offshore support vessels - The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVYxenJlQy1QWWt4N3FTUHZnc0FKQnVITEVoVThSTU02eXBaZ0d4dVdsRkt2Y2Q4ZURVUFZPampsdEVSSzlUMk96M1dQVXVMYWc0Y2s3bnlYYnZLbi1lVnlBVENubzR6YnBoNlhUd2RpaGJEcHhNTkMteGxQY3V4RmowZVljbFUybTV0dkRLVWNtRDhrUEN6UGdQOXRneTNuYWRTb0I2VW1RS0Nvek1fME9OVzFTeVFkZ3R0UzVjMWRCdHlF?oc=5",
+     "published": "Thu, 03 Dec 2026 10:48:09 GMT",
+     "source": "The Malaysian Reserve",
+     "tags": []
+    },
+    {
+     "title": "Lianson Fleet buys pair of ultramax-class bulk carriers - Shipping Telegraph",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNzk0VWhubzVtQXRzMU8yemhRQU5WNU5CS3FaUUVhczVja0JQZmVrdnhWUWtrTXNRMEZqcW4xcmU5RlE1SzR3eGo4bXRhMkktZnF3SzlrR2JmSGxZdFZvMURPZDdTRF9tcE5rTmVrTkNvLUE5LV9OdC1UWkFlcEhwRER1M0EwdlBUMWZaUkk0cmtrWGhtOEZWbjJXTkhsM2w1OS1tX2RxbTMxZ1h2UGc?oc=5",
+     "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+     "source": "Shipping Telegraph",
+     "tags": []
+    },
+    {
+     "title": "AirAsia, Public Bank, United Malacca, Vestland, Hektar REIT, Meridian, Lianson Fleet, Green Packet, Hextar Capital, MSM, MISC, Infomina & PTT Synergy - The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4bTBNczc3WmFuMXpabVlla0NCVG1CS0ZxM0VnQ3RXSlBDRXh5dFVxbnFmbi02MFBmVjh5XzJsSmwzWHlYaXhNbC1IdWN2bTRo?oc=5",
+     "published": "Thu, 03 Dec 2026 14:46:28 GMT",
+     "source": "The Edge Malaysia",
+     "tags": []
+    },
+    {
+     "title": "Lianson Fleet Group Says Unit Buys Bulk Carrier For $16 Million - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcENYd0lBNXlsYUVSbFhlaXRBU3R4UkVlcWh6d1ozVExsTGo3RkszbTM4TGlYVWNjTFRzRVZmWFR3VGFhOVcwSjhWNllyZ2s1dThpOHJYeVE4MnBSbmFOSllWY19IdmNrWDVnUzRaOGpQNFlScXowZlNtM0VSaGdFOVlHVkJVTHBUR2RwcGJCZGc5YzBqaU5sTE5pNVFmWjJBT3FvcW1WZUp3LVpOTW92VVJ2bTkwRVJyNGFBN3pnUmh6c05uZXhWSGNMdG8?oc=5",
+     "published": "Thu, 03 Dec 2026 10:30:48 GMT",
+     "source": "TradingView",
+     "tags": []
+    },
+    {
+     "title": "Lianson Fleet Group expands shipping fleet with RM66.62 million bulk carrier purchase - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQlF6V3k4b3lacDVxME51S1VxYmxNcVNhenhpOEp6OUNteTlqNVpNeU5LX0s3VFZwMThwUzJJNkM5WE5vZGYzR2JXMmNEZFBweC1tejJ4Y0V3dk54WXRsdWZzWVlEWnc5UDA5MHJfWU15RC1PUVFRdjFRdlFva182ZHBMQjZHdXh4MFZpUVJTUTRONXhDc0hhSi1hWQ?oc=5",
+     "published": "Thu, 03 Dec 2026 11:40:49 GMT",
+     "source": "Traders Union",
+     "tags": []
+    },
+    {
+     "title": "Lianson Fleet upbeat on growth as marine services expansion lifts earnings - NST Online",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1JqcExjazZYOVhQS1hlTXMwVVhud2VQLUxDczd6eUtYaGlfQk0wZFY0dnppM0hOR0NGYThJeWRlYnJ5eWQxb2FXZW1ZMVYzclJGQ002UHh5WGZvM0FSTzNkSHQ3ZzdpMDBZMDFXMGp6QTFtbjh1V3g4ZUduZEpsaHFOdUs4aUVSdnRCZVljbWJRa3lpMXdOaU5pNWxzNmVYUzI2Q0V6OVRsWXpycmxLZDYxSnVKNVM0QkRzRGlHV0ZFc3NwMklKeFE0WdIBvgFBVV95cUxPTjQ2VzhHeHAtZ09wVXJNZElqcEdpLTQ0VGxWSzd2S1pZaUx5eENaQVpYdmwxTllFY3dPUDItNzh3RzFQdGl6MUNoM1h3cFVWa2prQ01mS0dqTmFlSzF0RnZLa2pNNmJzU21lX19sdFZJWDdRSmtsYWg1SmgyVlpYdmpYeHhYZnZneUl6ZDc5bWxhN0pCQWxTR3M2Um9mQ1dFZFZld1B3SFRyWlpNNzRQdkNPYXcwOWwzNjk2Tm1n?oc=5",
+     "published": "Mon, 30 Nov 2026 01:58:59 GMT",
+     "source": "NST Online",
+     "tags": [
+      "Results"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5141",
+   "name": "DAYANG ENTERPRISE HLDGS BHD",
+   "short": "Dayang",
+   "sector": "OIL & GAS",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/5141",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 2780120,
+    "daily_move_sd_pct": 4.89,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 1.15,
+    "prev_close": 1.19,
+    "change_pct": -3.36,
+    "day_high": 1.18,
+    "day_low": 1.14,
+    "volume": 784600,
+    "price_time_kl": "2026-12-04T14:35+08:00",
+    "currency": "MYR",
+    "spark": [
+     1.17,
+     1.18,
+     1.18,
+     1.17,
+     1.17,
+     1.17,
+     1.17,
+     1.16,
+     1.16,
+     1.17,
+     1.17,
+     1.17,
+     1.17,
+     1.17,
+     1.17,
+     1.17,
+     1.15,
+     1.16,
+     1.16,
+     1.15,
+     1.15,
+     1.16,
+     1.15,
+     1.15,
+     1.15,
+     1.15,
+     1.15,
+     1.16,
+     1.15,
+     1.16,
+     1.16,
+     1.16,
+     1.15,
+     1.14,
+     1.14,
+     1.16,
+     1.15
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "Dayang's Outlook Remains Weak After Disappointing 3Q, Uncertainty In Domestic Activity - Moomoo",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSmMtX2hOZXE2bVBQUFRoMjNrOGJWQUhrVkEtS0ZTR2d5MURJbUtadHlpbEhIRFNxZUZNWUFXS3FHN19jVWFpbTRzblh2eWp1dXBhRDhIQnpoM21ua196Z0xReUxaTjZzR1RVc3p3cDlDOW5OVk5JYldTanN2NFVvekpOZGVaZ3NkQmdqMDZTTDlpS3Z2OEVOMWZkU2lJSmgweF9ld3VHR0E1WEJOREVMQg?oc=5",
+     "published": "Sat, 28 Nov 2026 19:47:28 GMT",
+     "source": "Moomoo",
+     "tags": [
+      "Results"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5132",
+   "name": "DELEUM BERHAD",
+   "short": "Deleum",
+   "sector": "OIL & GAS",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/5132",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 396465,
+    "daily_move_sd_pct": 0.86,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 0.84,
+    "prev_close": 0.865,
+    "change_pct": -2.89,
+    "day_high": 0.865,
+    "day_low": 0.84,
+    "volume": 268000,
+    "price_time_kl": "2026-12-04T14:32+08:00",
+    "currency": "MYR",
+    "spark": [
+     0.865,
+     0.865,
+     0.86,
+     0.85,
+     0.855,
+     0.85,
+     0.855,
+     0.84,
+     0.84,
+     0.84,
+     0.84,
+     0.84,
+     0.84,
+     0.84,
+     0.84,
+     0.84
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": []
+  },
+  {
+   "code": "7277",
+   "name": "DIALOG GROUP BHD",
+   "short": "Dialog Group",
+   "sector": "OIL & GAS",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/7277",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 4752360,
+    "daily_move_sd_pct": 2.3,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 2.01,
+    "prev_close": 2.01,
+    "change_pct": 0.0,
+    "day_high": 2.02,
+    "day_low": 2.0,
+    "volume": 971100,
+    "price_time_kl": "2026-12-04T14:38+08:00",
+    "currency": "MYR",
+    "spark": [
+     2.0,
+     2.01,
+     2.01,
+     2.01,
+     2.0,
+     2.01,
+     2.01,
+     2.01,
+     2.01,
+     2.01,
+     2.01,
+     2.01,
+     2.01,
+     2.01,
+     2.01,
+     2.0,
+     2.01,
+     2.01,
+     2.02,
+     2.02,
+     2.02,
+     2.02,
+     2.02,
+     2.02,
+     2.02,
+     2.02,
+     2.02,
+     2.01,
+     2.01,
+     2.0,
+     2.01,
+     2.02,
+     2.01
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "Trading ideas: TM, Bursa Malaysia, Mah Sing, Reservoir Link, MN Holdings, TNB, UEM Sunrise, BCorp, MRCB, IOI Corp, Dialog, YTL REIT - The Star",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaUZoTE9NQVZTcmRDQkN0X1JMczY5Y1pfSi0wU1A1Um9zZkpmZ2VGb28zbVNrTFFJNzh5c0N3ZDlzYU9ZNWx0QUpiZFpPWlYyOTA5U1JQVVVGcVBnRnZ2R00wTVVxdUhsVlJiNFppbGRKT2NSaHoyRGdKRmJ6UFJIMWZkS0liRTVCdlNiOUppcS1SMzBNMkxpMWQ2a1NROGo2RXJMbkxlRWpiU2NSQ3NYWTNDQzhpZExhc2ZzYi1qMUZEcEFPSlY1allTLTVSU1duNXJydnVwZl9MRHFkaHlWR1FJbkZ1dUJIbUFPTzdsa0FIckszNmRFZjJhX2w0enZpTnpLUTBKVnBGV1VXUzVwdHB3?oc=5",
+     "published": "Tue, 01 Dec 2026 00:36:00 GMT",
+     "source": "The Star",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "code": "7293",
+   "name": "YINSON HOLDINGS BHD",
+   "short": "Yinson",
+   "sector": "OIL & GAS",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/7293",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 6160445,
+    "daily_move_sd_pct": 1.94,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 2.19,
+    "prev_close": 2.2,
+    "change_pct": -0.45,
+    "day_high": 2.2,
+    "day_low": 2.18,
+    "volume": 2207100,
+    "price_time_kl": "2026-12-04T14:30+08:00",
+    "currency": "MYR",
+    "spark": [
+     2.19,
+     2.19,
+     2.19,
+     2.19,
+     2.18,
+     2.18,
+     2.19,
+     2.19,
+     2.19,
+     2.2,
+     2.18,
+     2.18,
+     2.18,
+     2.18,
+     2.2,
+     2.18,
+     2.19,
+     2.2,
+     2.19,
+     2.2,
+     2.19,
+     2.19,
+     2.2,
+     2.19,
+     2.19
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "Yinson’s financials in the spotlight amid privatisation offer - The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLeHRhTW9CVkhTbnRZai1sc25OcG93Yjkwdm9KYTQtWmt0VGl2Q3FrZEJDVndfR016cUhCOVAxQVdKcFlBTFY3aTNSbWdoTTVW?oc=5",
+     "published": "Tue, 01 Dec 2026 06:00:00 GMT",
+     "source": "The Edge Malaysia",
+     "tags": []
+    },
+    {
+     "title": "From FPSOs to FLNG: Yinson Production’s push into the next offshore energy frontier - Offshore Energy",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZlNFVjUzVmJRdVVWT2R6bm1UaDF6ZEFqMHhON0U4Z3lLZUFFTmRDdWgwRloyTV92bGpsZ0JwVkxiZHVhMkJ0YnphVEZTVC1VQ0s4UzNIN3ZNaE5aT3c2enh4REV1eEtObHJtOFBMeG9IQW9XWEZkVjQtZlAtdVdpenNCWHBxUVZfNGJyUkRBbU9NSFNnUXdDOV9BdEFMdk5uMUtJbFl4YWdMSkJ5QUh4YTlKS1N0MTJQWjR5Z25VV3pJQQ?oc=5",
+     "published": "Fri, 27 Nov 2026 14:30:00 GMT",
+     "source": "Offshore Energy",
+     "tags": []
+    },
+    {
+     "title": "MISC's Yinson bet: Beyond the RM3bil price tag [WATCH] - NST Online",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnhWN2NQVEJwbG5tMFM2X3pGcUZUbWtqV3ltSE84SHlzbnp6Ti1oRmhBb19qLTJKdjdXcklicC1iUlpUaU1CR1dtRHlMcW9KOGFGZjB6U1JiT2x0RnhQdEZlNEVLN2NWaUFvTVFBSjk0OW9kQ1JSbzk5d2RFQXFBdW80allGYmdLQ21SUzRULUNFNHU5TjcyS0pocDVxWW5STi1VR3NLVdIBrAFBVV95cUxQU3gzNjlYV1V6eGtkYnJaT05iYk9WQjJoSWd2UC1EVldfNk1EekRkbE9ESTEzUEdYek4wa3BBTFJtczdqNXVWZEcxaU5KUUtUMG9POUtXQVpRUmc3QWhSa3c0MGdOeWlVY3hHYm9SVzVwSkM2ZXFOVjFQWnZZQ2dsYmRJRExoazk2cllRaTJ4ZG1ZRXhvcGZLQUNMaG53YVRuTDFidERwVUZHMFJF?oc=5",
+     "published": "Mon, 30 Nov 2026 00:00:33 GMT",
+     "source": "NST Online",
+     "tags": []
+    },
+    {
+     "title": "Yinson privatisation puts financing structure under investor scrutiny in Malaysia - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeW9XNVZpdUtfMXRaaGFIVGswbG92NWgwMTYyWjBQNzNlQTd3TlFTVkFadjY4RlhpajdsN1hFWlhWcHBMcWhOOFV4UjlSSDRjMzVuc25LQ1JyRzJzQmF0VFMwZmVBSktoWHF6dmVvMTlFam5jZVJZTXd6MW5pZldZM3RnSFdzcEVtYm12YzhGaFhqR1hwSUdSWE9YTVBPcVFfQWxyMQ?oc=5",
+     "published": "Tue, 01 Dec 2026 06:11:55 GMT",
+     "source": "Traders Union",
+     "tags": []
+    },
+    {
+     "title": "Asia-Pac M&A [Nov 2026 Wrap]: Wacom, Yinson, Mayne Pharma, Nuix, Global Security, DoubleDown - Smartkarma",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb2dYazdndlhJcXRzMVlzX0c4eEtacV9qdk9nVm4zZEZ6bUMyVDRkcXpoWTdNNUE2cWRfaWNSSnV6WFpWY0cxQWpodTRqdHRIRDdHMmg1ZjVPVGV4MHhaUGh1anZRcFNWeHVaN1FJdlJnLTZaTGJVYjZZbHRlRElzU0VRV294SXNOX19zSmg0RTlmRGhyZUZxbWNraEFLTDNBcEE2dWlGTHhyY0NkY29wcDBhUVY2ZDBoMEhoVzR0bXhHR0hUSVdDMmJ1WkY0c2JqVk1PWFBVUU4wOG9LeG0zTEpKTjZyQQ?oc=5",
+     "published": "Mon, 30 Nov 2026 22:10:06 GMT",
+     "source": "Smartkarma",
+     "tags": []
+    },
+    {
+     "title": "DNV Approves Provaris-Yinson LCO2 Tank Design - Wisevoter",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM1hodFBZLU8tc1lLWnpLd1hRN0J0RUNtMEs2ZU5GNllIeHFPazRSQ0dDazFaMmkwVWxqN3lqV0xMSEVZMW91UEl6N2NiemhTTUgtendMUXFYTzc4OUZLalI3UGVBal9CVjhkS21Ub0ZwT09tbHNfNGZFTDVzQVZqZlA4NA?oc=5",
+     "published": "Mon, 30 Nov 2026 13:18:37 GMT",
+     "source": "Wisevoter",
+     "tags": []
+    },
+    {
+     "title": "Yinson Announces UBS Share Dealings Under Takeover Rules - TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGFZVXFTMFI0ZGY5R3ZHTFdGZmdsUmhxNkFVVDEzQVZtcThlSWtHM0xWQXV2Tk1tdUxidE1kU1BGYTVGejNLRlB1OWdKR1lVRGVkX19JZTBHTTliOXAtM1BhV3lwZUNEckpDYk9lTERFV3NZYXVCTnhiZlNpM0hUcEVUWW5GQVoyYVhJQlZLdXBQNHhoTGp6TE15elYwNnBaQzM5bnBtdk1jOGdw?oc=5",
+     "published": "Wed, 02 Dec 2026 03:58:02 GMT",
+     "source": "TipRanks",
+     "tags": []
+    },
+    {
+     "title": "Yinson Discloses UBS AG Dealings in Its Shares - TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbGRDdVU0RTRkYkZhUU1xY0hReUdqWFlMeVZJSHlVdU1LbE1tUHBiako2MDJiLXJpSks4bVVxNjNDRE9kZlp6SVFmVjBiYmNObExGVDZ5NHJIOHdSMThqenRfMW1UTEQyQ0llNHNEajZHYWNmcGZQa0VJRmNZTGg4M252cGxBem1vaWZXTVkwREt6QjJsT3N4MU43WG1ZTEU?oc=5",
+     "published": "Fri, 04 Dec 2026 03:58:37 GMT",
+     "source": "TipRanks",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "code": "5243",
+   "name": "VELESTO ENERGY BHD",
+   "short": "Velesto",
+   "sector": "OIL & GAS",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/5243",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 12629715,
+    "daily_move_sd_pct": 2.86,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 0.19,
+    "prev_close": 0.195,
+    "change_pct": -2.56,
+    "day_high": 0.195,
+    "day_low": 0.19,
+    "volume": 3578300,
+    "price_time_kl": "2026-12-04T14:38+08:00",
+    "currency": "MYR",
+    "spark": [
+     0.195,
+     0.19,
+     0.195,
+     0.195,
+     0.19,
+     0.19,
+     0.19,
+     0.195,
+     0.19,
+     0.195,
+     0.195,
+     0.195,
+     0.19,
+     0.19,
+     0.19,
+     0.19,
+     0.19,
+     0.195,
+     0.19,
+     0.19,
+     0.195,
+     0.19,
+     0.19,
+     0.19,
+     0.19,
+     0.195,
+     0.19,
+     0.19,
+     0.19,
+     0.19,
+     0.19,
+     0.19
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "Velesto’s dividend yield set to top 10% this year, MISC to offer bigger payout — analyst - The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwdk16X2hybzBwRC15NXpxWlhwMWFzQ0FRUmtaNzVmMU5VdHhTNmp1QldYbnJCTTZvcmxJcVYxU19DU244ekpTajdlN0xuQkx3?oc=5",
+     "published": "Fri, 04 Dec 2026 04:25:15 GMT",
+     "source": "The Edge Malaysia",
+     "tags": [
+      "Dividend"
+     ]
+    },
+    {
+     "title": "Velesto and MISC expected to boost shareholder returns in Malaysia’s energy sector - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQVFtWVM5aUlickZYcUZjc09yVzF5X3g3Qk10LWxxX1R3SzJYS0llZGdzN1hXd0tPZUdXeUIyWjEtLUkzNm13TFNLZGNyNU51a0VORTMwM2g3MUU3V2o1WVJiUVRaYU1XaUtYc1cwNkxueXBYZ1NROHdZaTJ2MWpwY1VHeU1FTDBjTDVuTVhrOGIzZnc?oc=5",
+     "published": "Fri, 04 Dec 2026 04:40:37 GMT",
+     "source": "Traders Union",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "code": "5199",
+   "name": "HIBISCUS PETROLEUM BHD",
+   "short": "Hibiscus",
+   "sector": "OIL & GAS",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/5199",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 2826780,
+    "daily_move_sd_pct": 2.13,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 1.77,
+    "prev_close": 1.83,
+    "change_pct": -3.28,
+    "day_high": 1.8,
+    "day_low": 1.76,
+    "volume": 1136900,
+    "price_time_kl": "2026-12-04T14:37+08:00",
+    "currency": "MYR",
+    "spark": [
+     1.79,
+     1.79,
+     1.8,
+     1.8,
+     1.8,
+     1.79,
+     1.79,
+     1.8,
+     1.79,
+     1.79,
+     1.79,
+     1.79,
+     1.78,
+     1.78,
+     1.77,
+     1.77,
+     1.77,
+     1.77,
+     1.78,
+     1.78,
+     1.77,
+     1.78,
+     1.78,
+     1.78,
+     1.78,
+     1.78,
+     1.78,
+     1.78,
+     1.78,
+     1.78,
+     1.78,
+     1.78,
+     1.78,
+     1.77,
+     1.77,
+     1.77,
+     1.77,
+     1.77,
+     1.77
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "Hibiscus set for improved performance in second half - The Star",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZXl4NFFOcklPby1nRWJuR05OUm1QN1NUTFRNeDdmT3J0TDR6MVpNSzNOZDNQQi1CVGYwTmFQczZjd2xxaDk4U19lbG1IcTRUS0VCUWZBc2JnY18tOUZLdXJITW0xZmFXT3JWanBiOG5uNU9wMEhGMXZMQWl1c1FMdXAweUNuckZUczB4R2x6a0oyNEpDUUFnQ3ltVjBtZGN0Z0ZhSWxCRnBuUGhjU2FVT3ZLTQ?oc=5",
+     "published": "Mon, 30 Nov 2026 23:04:05 GMT",
+     "source": "The Star",
+     "tags": []
+    },
+    {
+     "title": "Hibiscus Petroleum Q1 net profit jumps to RM101mil - NST Online",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHV4dnBZcjFocmJXcnVtcWJEUUJwRV9qZVZTdFJEaUpmNFF0RC11UDZFSDRPcFBJVk5vTXBacEtDYmNIZmVHR1hONlNBcEJPSE1zdWV4NlpDa1ZyV3hCQVJ5YUdaeHNRdXJyTXpzZS1LZEQxWGhucVVBWkRkRndQM0NENERDNXgyWGl0aU9IN25yYnBlb0NCOUtSNExGNkVIS1dxQTNra2phSlc0a3pJU2NIMktoZEtZSHA40gGuAUFVX3lxTE14bXVUeEhpb201bHBOTi1QcDl6cUJWZFhZRzRtYnE1SGNYdTZPY0hwbXZZUjIzc0ZwckdkMFhrQnVwX2lPX21MOGtENmpTaHVLQ0J5UF9sWmxXRzQzeGYySlhsQS11d1JKT0E3R3N2azNOeHpJRThYNW5BSTkxLU1Eb3RmTnBYUmV6MUZOZzRTOTBwRUJITnB4OEdVLTl0QlB6cEVlUGd5VTRpTGJSQQ?oc=5",
+     "published": "Fri, 27 Nov 2026 13:11:47 GMT",
+     "source": "NST Online",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "Hibiscus Petroleum Posts Q1 Profit Attributable 101.1 Million RGT - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdFFZMWRiaTZzOVhxOEpFd1NwS19BakZ3MWFzem54ckpRNG9sY1V4dTlXM0pvU1A4NnVENmpzVk8yNVJITjFCc3RxaWNKYkpBeDNaTGo1REFzcVZJWWs5TE1uUzRyc0hLMnF0eENTTjUwajBBTUhuWDRhNFFocDBJcTBHQlg3TFBKZ01FQkMzbGowaVZXQ1pnQVNzVWZKTm0yWm44aHg4WlhwTUFzMldrRUZ0THI3OGZKWTBZdm5jbGFFYUZaSFBaMHh5RjFmRndh?oc=5",
+     "published": "Fri, 27 Nov 2026 08:17:12 GMT",
+     "source": "TradingView",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "Zaidah Ibrahim Appointed Hibiscus Petroleum Nomination Committee Chair - TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRlBUQlkzQzJ6WElsYkZiRHppdS1rN2czdllOcm1aYi1iQzRTMWtvMTMxSWRNT1dWMEZYT0t0d0o0T25TWjI1ZzZQOXBNNGJYd0V6WVpkVFRCc0lBZEtFcXZaQXRFSVlHZWhHN3pNajZKeW8xWWtqbXZHTFAyTHJsbGdkTExFREplT202Q2d1dWUwMTJVYUhJcVJvYnAzOFF2V2hrY2p1T0loVWhpSTc1aWdmTWp2MG92bkd0VkpUQQ?oc=5",
+     "published": "Thu, 03 Dec 2026 10:55:38 GMT",
+     "source": "TipRanks",
+     "tags": []
+    },
+    {
+     "title": "Hibiscus Petroleum Independent Director Zaha Rina Retires - TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc1ZIVjRhcmFwdC1qS01Jd2hyXzl1NWdxcXlkaDNjSjFCVWh3NnIwQzlsU21TME5VUDM3X0tiaDRodndodk1UR2laRklhdFlGUEtnM0ZaTl9GRldtU25ZQVBMWWNmQnlUTjRNMlpFSHB2M2Q5YUpucXVEd0gyTmhFVmhGeW85VDBCdmxhZk9qRVVaNXptQUlObmU0czBJa3VYNWFTcC1MTVgwRDFvTUE?oc=5",
+     "published": "Thu, 03 Dec 2026 10:08:11 GMT",
+     "source": "TipRanks",
+     "tags": [
+      "Dealings"
+     ]
+    },
+    {
+     "title": "Hibiscus Petroleum Shareholders Approve All AGM Resolutions - TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdU8yczVQUVoycjVyRGprcnBIM1B1d2w3bHpWZ01ibTBiU0FFaXZ6aFBrQ0pIdDl3bHZVMnVEYTlxTWxTaG95ME8zOTZHNTZ2ZlIzOWdDZkJOWVZVLUt3ck05RGpINE9leHdqZExZYzVHd0lvaE9nQ3QtNXVER3FVamRPZjJNNG5IXzRVaGhSR1JKMmhoZElmRzgzcV92d2x2VHFydS1LcHQ3SnIwblVKSg?oc=5",
+     "published": "Thu, 03 Dec 2026 05:58:33 GMT",
+     "source": "TipRanks",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "code": "5218",
+   "name": "VANTRIS ENERGY BHD",
+   "short": "Vantris Energy",
+   "sector": "OIL & GAS",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/5218",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 1030675,
+    "daily_move_sd_pct": 2.75,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 0.245,
+    "prev_close": 0.245,
+    "change_pct": 0.0,
+    "day_high": 0.25,
+    "day_low": 0.245,
+    "volume": 481900,
+    "price_time_kl": "2026-12-04T14:34+08:00",
+    "currency": "MYR",
+    "spark": [
+     0.25,
+     0.245,
+     0.245,
+     0.245,
+     0.245,
+     0.245,
+     0.25,
+     0.25,
+     0.25,
+     0.245,
+     0.245,
+     0.245,
+     0.245,
+     0.245
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "Vantris Energy JV secures RM1.7b Petrobras contract in Brazil - The Sun Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmg2WkZNVTBGb1VuTnpyckZXZWZ4UGR0RDFTVGY3S2xYeG1QTmViZHhzTVJSUFVhTmNaQkFWVENBRVdaNHp1UWZoRnRYN00wbnZZUHBfaHR1RmU1VlFwZTdUTmVtNHlDR1BjRTJsb2U0S0ExRExfQjZ3Vk1UMW1WOFVGcDQtbW5melNjQmZPaEpnUm8?oc=5",
+     "published": "Wed, 02 Dec 2026 03:57:14 GMT",
+     "source": "The Sun Malaysia",
+     "tags": [
+      "Deal/Contract"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5012",
+   "name": "TA ANN HOLDINGS BERHAD",
+   "short": "Ta Ann",
+   "sector": "PLANTATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/5012",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 294905,
+    "daily_move_sd_pct": 2.61,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 5.43,
+    "prev_close": 5.5,
+    "change_pct": -1.27,
+    "day_high": 5.48,
+    "day_low": 5.4,
+    "volume": 58300,
+    "price_time_kl": "2026-12-04T14:38+08:00",
+    "currency": "MYR",
+    "spark": [
+     5.48,
+     5.42,
+     5.42,
+     5.44,
+     5.45,
+     5.45,
+     5.47,
+     5.43,
+     5.43,
+     5.42,
+     5.41,
+     5.42,
+     5.42,
+     5.41,
+     5.42,
+     5.4,
+     5.4,
+     5.43,
+     5.42,
+     5.42,
+     5.43,
+     5.42,
+     5.43,
+     5.42,
+     5.43,
+     5.42,
+     5.43,
+     5.44,
+     5.44,
+     5.43,
+     5.43,
+     5.43,
+     5.43,
+     5.44,
+     5.44,
+     5.43,
+     5.43,
+     5.43,
+     5.43,
+     5.43
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": []
+  },
+  {
+   "code": "5138",
+   "name": "HAP SENG PLANTATIONS HLDGS",
+   "short": "Hap Seng Plantations",
+   "sector": "PLANTATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/5138",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 388705,
+    "daily_move_sd_pct": 1.65,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 2.07,
+    "prev_close": 2.1,
+    "change_pct": -1.43,
+    "day_high": 2.11,
+    "day_low": 2.07,
+    "volume": 35700,
+    "price_time_kl": "2026-12-04T14:34+08:00",
+    "currency": "MYR",
+    "spark": [
+     2.11,
+     2.1,
+     2.1,
+     2.1,
+     2.09,
+     2.09,
+     2.1,
+     2.09,
+     2.09,
+     2.09,
+     2.09,
+     2.08,
+     2.08,
+     2.09,
+     2.07,
+     2.07,
+     2.07
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": []
+  },
+  {
+   "code": "5285",
+   "name": "SD GUTHRIE BHD",
+   "short": "SD Guthrie",
+   "sector": "PLANTATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/5285",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 6367180,
+    "daily_move_sd_pct": 1.22,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 5.83,
+    "prev_close": 5.89,
+    "change_pct": -1.02,
+    "day_high": 5.96,
+    "day_low": 5.82,
+    "volume": 2461700,
+    "price_time_kl": "2026-12-04T14:38+08:00",
+    "currency": "MYR",
+    "spark": [
+     5.95,
+     5.92,
+     5.91,
+     5.91,
+     5.91,
+     5.83,
+     5.85,
+     5.86,
+     5.87,
+     5.85,
+     5.86,
+     5.85,
+     5.86,
+     5.85,
+     5.85,
+     5.89,
+     5.87,
+     5.86,
+     5.85,
+     5.85,
+     5.85,
+     5.84,
+     5.82,
+     5.83,
+     5.84,
+     5.84,
+     5.84,
+     5.84,
+     5.84,
+     5.84,
+     5.84,
+     5.84,
+     5.84,
+     5.84,
+     5.84,
+     5.84,
+     5.84,
+     5.84,
+     5.84,
+     5.83,
+     5.83,
+     5.83
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "Insider Moves: Mentiga Corp Bhd, KPJ Healthcare Bhd, SD Guthrie Bhd, YTL Power International Bhd - The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nbjdxNzIwQ3V4eXZDU3ZDT2Fwc284b0piaS1oMUxxZFIzWk9nV2M4ajVLcVJIS2phM0k3N0VObEYtVlpSQ3M3R3ZnSUFFbGlR?oc=5",
+     "published": "Tue, 01 Dec 2026 06:00:00 GMT",
+     "source": "The Edge Malaysia",
+     "tags": [
+      "Dealings"
+     ]
+    },
+    {
+     "title": "SD Guthrie clears two conditions for RM418.51m Kulai land sale - EdgeProp",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQWZkTEN3SlJOSTYwT2dvSzdFbTdjWk5YWlllSnNRNDNsOGpEMExueDZwcHRtUWpHZGMxcGE0VXNrN1gxaXUyUnJoOVd5dUgxOWpYZVJFWWxYNFBKMEctNE84M2dMZEx2Q3NHeXpEZ004a2daRXlNSWY3dW1qT1ZVMkJUbUlKZFUtcDl5aGtjTkptUWZuZ2NYTm11MW80Zw?oc=5",
+     "published": "Thu, 03 Dec 2026 03:10:03 GMT",
+     "source": "EdgeProp",
+     "tags": []
+    },
+    {
+     "title": "Bursa filings highlight major shareholding changes in Mentiga, KPJ, SD Guthrie and YTL Power - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNV85cGtUeWR1aGFDV0JaTTlhbk5ZX0xQdWY3YkctZlBIdjU2OUZ4TzZUMHdhaE1valp5Qkx4bk44VHM1NjFQb2tPSlhYVnVSQ2ZibXVJcU1CaDVScEc1WWFINUVoUnUxa3k3UmRReERUYmV1YzlCWXhReHZHX1pEVTVSRmxHalBBWF9kcDJUZ0hLM1JRYktiMFphUEVua1lFRzRyM1Fn?oc=5",
+     "published": "Tue, 01 Dec 2026 06:11:52 GMT",
+     "source": "Traders Union",
+     "tags": []
+    },
+    {
+     "title": "SD Guthrie stock gets 11.50 sen interim dividend for FY2026 - ad-hoc-news.de",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc0xWN3pCLUJveHRibWVScmp5aVhaRFRyVkZUUlJreU5SaENlS25XMzJkTVBsVmJJYkNSeV9aTTlVc1F5d3BPbjNDbWdrSml3bW5rLWJUVG02MWZZdWZaX1E2RnhTVzVQcGg0dmJRNGIyakJmT3hfV2RHcXBDQ3NRYWMtTjR2aVZ0Xy1mTy1QeGZJUHdjZXFKS3V4ZE9TcE5NeWJhd1ZoMWN6VVZMRGMyNlpNM2ZKUUJwX0E?oc=5",
+     "published": "Tue, 01 Dec 2026 23:54:44 GMT",
+     "source": "ad-hoc-news.de",
+     "tags": [
+      "Dividend"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2089",
+   "name": "UNITED PLANTATIONS BHD",
+   "short": "United Plantations",
+   "sector": "PLANTATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/2089",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 1286380,
+    "daily_move_sd_pct": 1.06,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 31.2,
+    "prev_close": 31.68,
+    "change_pct": -1.52,
+    "day_high": 31.68,
+    "day_low": 30.84,
+    "volume": 67000,
+    "price_time_kl": "2026-12-04T14:39+08:00",
+    "currency": "MYR",
+    "spark": [
+     31.68,
+     31.62,
+     31.5,
+     31.5,
+     31.54,
+     31.52,
+     31.46,
+     31.4,
+     31.38,
+     31.38,
+     31.3,
+     31.3,
+     31.34,
+     31.34,
+     31.32,
+     31.36,
+     31.38,
+     31.36,
+     31.4,
+     31.38,
+     31.2,
+     31.1,
+     30.88,
+     30.88,
+     30.84,
+     30.9,
+     30.94,
+     30.96,
+     30.94,
+     30.94,
+     30.94,
+     30.94,
+     30.98,
+     31.04,
+     31.0,
+     31.02,
+     31.0,
+     31.0,
+     31.02,
+     31.12,
+     31.2
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": []
+  },
+  {
+   "code": "5323",
+   "name": "JOHOR PLANTATIONS GROUP BHD",
+   "short": "Johor Plantations",
+   "sector": "PLANTATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/5323",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 2296600,
+    "daily_move_sd_pct": 1.28,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 1.7,
+    "prev_close": 1.72,
+    "change_pct": -1.16,
+    "day_high": 1.72,
+    "day_low": 1.7,
+    "volume": 136000,
+    "price_time_kl": "2026-12-04T14:39+08:00",
+    "currency": "MYR",
+    "spark": [
+     1.72,
+     1.71,
+     1.71,
+     1.71,
+     1.71,
+     1.71,
+     1.71,
+     1.71,
+     1.71,
+     1.71,
+     1.71,
+     1.71,
+     1.71,
+     1.72,
+     1.71,
+     1.71,
+     1.71,
+     1.71,
+     1.71,
+     1.71,
+     1.71,
+     1.7,
+     1.7,
+     1.7
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": []
+  },
+  {
+   "code": "1961",
+   "name": "IOI CORP BHD",
+   "short": "IOI Corp",
+   "sector": "PLANTATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/1961",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 7475140,
+    "daily_move_sd_pct": 1.44,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 4.17,
+    "prev_close": 4.25,
+    "change_pct": -1.88,
+    "day_high": 4.25,
+    "day_low": 4.13,
+    "volume": 1695100,
+    "price_time_kl": "2026-12-04T14:39+08:00",
+    "currency": "MYR",
+    "spark": [
+     4.25,
+     4.24,
+     4.24,
+     4.24,
+     4.24,
+     4.2,
+     4.2,
+     4.19,
+     4.19,
+     4.18,
+     4.18,
+     4.19,
+     4.18,
+     4.17,
+     4.18,
+     4.19,
+     4.16,
+     4.16,
+     4.16,
+     4.16,
+     4.14,
+     4.17,
+     4.17,
+     4.16,
+     4.16,
+     4.17,
+     4.16,
+     4.16,
+     4.16,
+     4.16,
+     4.16,
+     4.16,
+     4.16,
+     4.16,
+     4.17,
+     4.16,
+     4.16,
+     4.16,
+     4.16,
+     4.17,
+     4.17
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "Plantation segment to fuel IOI Corp profit expansion - The Star",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0Q1RmUzOHVQMGJTNUVQZjlsSDRVVkFabnFOUXZQSWFaMFFjcURnRUZwV2tXRFFnX1lhalZhVXBPV1dEeno5UkJTeVFGVWZwVFdOZ3Fta0lSSEhmSjMtV0F6R3dlbm5yMTBvWDZMeHlqRFdTRTByUVBSMTFsdVNYTjlxY1MwelR2QldSaXl2OFVYOE5nUkdvLVpNWHlHTklJX3VCMVdLZlNTU3hsdXZDNVVyaw?oc=5",
+     "published": "Wed, 02 Dec 2026 00:34:57 GMT",
+     "source": "The Star",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "IOI Corp’s 1Q net profit rises 3% but underlying earnings decline on weaker downstream performance - The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJSHNEQTY0ZmNEYzJUcThWcV9VQTEwUzZzTmh0QVZpN3FYbVQwbTJaX0NyWWFqVkJ0enlENHhkYmlFYmhjSHd4WEVNOVNZLWk2?oc=5",
+     "published": "Mon, 30 Nov 2026 12:05:12 GMT",
+     "source": "The Edge Malaysia",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "IOI Corp’s 1Q net profit rises 3% to RM382m on stronger plantation earnings - The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa2hJSDVjOHJxME8wd2hOYWs5OWNqc3JVRXI3TWhZMFl6R2g0NFE5TXNkV25iNEFmNThiNTllT2ZLUm9tY0RMVTlLTmltSERQSUVqTjA1NzJ3ckVTT3NfUVpEcG11N002QVM5NE85aFpqOEd6OFEtamNfZGw2LW02bzRlN3Y0OWducWZPWTMxaGNiU2JtZ1ZJa1Frb2tOVll5S0lYQURYdFJyamNvZmNmY09nNXhHZGJZ?oc=5",
+     "published": "Mon, 30 Nov 2026 11:18:09 GMT",
+     "source": "The Malaysian Reserve",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "IOI Corp 1Q FY2027 PAT Up Marginally To RM388 Million - BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGJqczkyMlFQYi1EczExX0J1REpWczZVWUp3Q3hiY3IwWkRQT0JUb3dpc2tPZXROMnY0WHBjeWlLeXlGUmNoWFNxa0pIWXJJa25nQmwtSzdEVmxYMEF4cnprM0YxZmRGYmNQdDF1YUJrNm02QnBfV0IxS0o5dWRHc19NWC1samRGeHpGS0gyUkt6V2VjbzByTkNoRXZoTDQ?oc=5",
+     "published": "Mon, 30 Nov 2026 15:23:22 GMT",
+     "source": "BusinessToday Malaysia",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "Plantation earnings, fair value gains lift IOI Corp's Q1 earnings - NST Online",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakN0bFNZQjgxMWoyZEJmQWJlV2VNM3FRMjRJbEUzV2RVWVRhdVNRcmlETnNiYVpyZmU0X0o4bGo4ejltLVFIOFp0VjhBcFBUQUNxeDZvQ3ZBWVJ4LWxyVXdmYVZQeTJTb1RRQWRXZGpDbVppcFp1OGxiaS1SNnItRlZNbk9HdnhZd3pKVUdBUHZwMkpobk1NYm4xWGZNcUQxX2d4TS03TlFDTklNQ3BoYm9FVTZkRVBxMTVudlNR0gHDAUFVX3lxTE9NQW5XeHBRNDJMdnR5WDhlblNJdHZleWoyQnZnZFRwUXhZVXctSjhDVG16dUhoejVzWmNGUjR0cFcxZkVGX3NkUzhFUDQ5NXF5SVd5SmFPOTNkaGV4X3lNWXNTWFpZMEQ0WUZVV0Zwd1pnRkZVSTNjSFF6blJWMk9NMnR1RVk1S01tLS0zMVYta3VVOXVmZGNrWV9nZG5fZnlQVVNMU01qajcwMmZ6aHZVSG84T1VGNnljUmlIWnBrWHBTWQ?oc=5",
+     "published": "Mon, 30 Nov 2026 11:33:44 GMT",
+     "source": "NST Online",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "Plantation segment to fuel IOI Corp profit expansion - KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWWpSYXdubXNpQjVULXhhQTJLSWU2Q1VtZTEwMmxwQks3eXBWZk5JQjJ4cmRETVBWbU5wTFBaN3hqTXR3cUVGSkppSU5qYlpzN3k0a3Z0dHlJN2NmVmo2eXdDWWRYekdUZy1pX190azF6ZUN5eEtzbXRrRXZhSGVsSFlZZUJWeTNFcHpUZnRDMFRobGhMOGdxTmdYMzlVV3RGS1lkRw?oc=5",
+     "published": "Wed, 02 Dec 2026 00:41:32 GMT",
+     "source": "KLSE Screener",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "IOI Corp's 1Q profit rises on stronger performance - The Star",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNnJUU0RuT1FDek84Q2p5UTVicVVJd09XdHQyUHVtQkJ5cU5RTUlUdV82T0xKYzQ3MWxGakJLY19WM1VkOUQ4V0J0dHp3RWhKc1B0aGFIU3BPREZUeDlyQVlnbDY1Q0w4REZOcDcxVnExUS1qUjkwMkozMXZ3YjNybnhvNkR4N1pZYnNfRWRCSGdPNGoxSWQxVTA0WGVWTTQ5dTlielZaaVJlSzFlakZIM2tQUQ?oc=5",
+     "published": "Mon, 30 Nov 2026 10:58:00 GMT",
+     "source": "The Star",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "Telekom Malaysia, Genting, IOI Corp, MN Holdings, Mah Sing, MSM, Berjaya Corp, UEM Sunrise, IOI Properties, Tenaga, Mega First, Axiata & Zetrix AI - The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HZ0pRTjFlUWIybXowOGRkVThtRURNMTdwakFBYjhFSEhWbHBqbnFicmJMekZYbUpXTnBOalNPczdqRjZxaldaRFpzcjE0dmRI?oc=5",
+     "published": "Mon, 30 Nov 2026 14:57:05 GMT",
+     "source": "The Edge Malaysia",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "code": "2445",
+   "name": "KUALA LUMPUR KEPONG BHD",
+   "short": "KLK",
+   "sector": "PLANTATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/2445",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 472990,
+    "daily_move_sd_pct": 1.28,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 21.2,
+    "prev_close": 21.22,
+    "change_pct": -0.09,
+    "day_high": 21.44,
+    "day_low": 21.16,
+    "volume": 60200,
+    "price_time_kl": "2026-12-04T14:38+08:00",
+    "currency": "MYR",
+    "spark": [
+     21.44,
+     21.24,
+     21.16,
+     21.16,
+     21.42,
+     21.42,
+     21.24,
+     21.2,
+     21.2,
+     21.2,
+     21.18,
+     21.2,
+     21.2,
+     21.2,
+     21.22,
+     21.2,
+     21.2,
+     21.18,
+     21.24,
+     21.22,
+     21.2
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": []
+  },
+  {
+   "code": "4383",
+   "name": "JAYA TIASA HOLDINGS BHD",
+   "short": "Jaya Tiasa",
+   "sector": "PLANTATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/4383",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 1266720,
+    "daily_move_sd_pct": 3.05,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 0.94,
+    "prev_close": 0.955,
+    "change_pct": -1.57,
+    "day_high": 0.96,
+    "day_low": 0.935,
+    "volume": 344000,
+    "price_time_kl": "2026-12-04T14:33+08:00",
+    "currency": "MYR",
+    "spark": [
+     0.96,
+     0.955,
+     0.94,
+     0.95,
+     0.95,
+     0.945,
+     0.945,
+     0.945,
+     0.945,
+     0.94,
+     0.945,
+     0.95,
+     0.945,
+     0.94,
+     0.94,
+     0.94,
+     0.94,
+     0.94,
+     0.935,
+     0.935,
+     0.935,
+     0.94,
+     0.94
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": []
+  },
+  {
+   "code": "5126",
+   "name": "SARAWAK OIL PALMS BERHAD",
+   "short": "Sarawak Oil Palms",
+   "sector": "PLANTATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/5126",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 280070,
+    "daily_move_sd_pct": 2.21,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 4.56,
+    "prev_close": 4.67,
+    "change_pct": -2.36,
+    "day_high": 4.67,
+    "day_low": 4.56,
+    "volume": 92800,
+    "price_time_kl": "2026-12-04T14:39+08:00",
+    "currency": "MYR",
+    "spark": [
+     4.67,
+     4.64,
+     4.62,
+     4.6,
+     4.61,
+     4.62,
+     4.6,
+     4.6,
+     4.61,
+     4.58,
+     4.58,
+     4.56,
+     4.56,
+     4.58,
+     4.58,
+     4.58,
+     4.58,
+     4.58,
+     4.58,
+     4.58,
+     4.58,
+     4.58,
+     4.57,
+     4.57,
+     4.57,
+     4.57,
+     4.57,
+     4.56,
+     4.57,
+     4.57,
+     4.56,
+     4.56,
+     4.57,
+     4.56
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "Sarawak Oil Palms outlook hinges on palm oil prices - The Star",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZnZ2QWNoMS1ockljQnh5b0R2RmNzazFiUXV0U19DT2szYldNRVpBdkZTdlFSaHdYZE5oZ01jNHd3bFZWUnljVElYaU81eXlETUNMdlYyd0k5WnduYzlUR0plQUloaFhCWTBSNGtDT290STAzZ1kyU09DcDFMOTNRa3FOWXloeEJFQmE5QlpUaUF0d3lMMkxiOEpZaXdpUUhFTGlVNV9ETjQ5bTZFRzFkTmRn?oc=5",
+     "published": "Mon, 30 Nov 2026 23:08:04 GMT",
+     "source": "The Star",
+     "tags": []
+    },
+    {
+     "title": "Sarawak Oil Palms’ 3Q profit climbs 15%, declares eight sen dividend - The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrZHZ5THJ1ZlFYWmdxNEMtbWI4TUp2cnlLWVVKRGFsXzNOSVlZQThaOVBYR2xOdUVCb3MxZTY3UFk3dUtZSjI5Y25IcjVsZFhU?oc=5",
+     "published": "Fri, 27 Nov 2026 10:26:53 GMT",
+     "source": "The Edge Malaysia",
+     "tags": [
+      "Results",
+      "Dividend"
+     ]
+    },
+    {
+     "title": "Sarawak Oil Palms faces softer 4Q26 earnings amid rising cost pressures - Borneo Post",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzVmUGpkaE9TVjBYemFuQkRINGNwMFZJUlRDSktsVlRmZ01PbmFlU29tZTNodE55ZG51QUlqNktCc2d0SFlXMld0Ymo2aDFVckJPalZtcnVrX2FjNzlRVFh6aHFrS2JYU2lmTTVOcUtFcmpkUmRIOFdCVEJ6Z2NBQ0FCX2pZRW9Wb2hmS04xXzJLVkhKQW5zRFJPRHg4T3Y2aUJObWZ2ZUJUVEtvSWx4Tjl0QQ?oc=5",
+     "published": "Wed, 02 Dec 2026 07:33:32 GMT",
+     "source": "Borneo Post",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "Sarawak Oil Palms’ 3Q net profit rises 14.8% to RM127mil - The Star",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXNMUlo4dVJHeHlXUkNZdGpvRnh1V0ZiZ3pyMXVqdzVqY0ZzUGZYbVAzUmE1SnNKWExkOVBjUFkwR2NSMGZkT2RDbTlPTm9hNXEyZXUtOHRaNjlGRTh2YVZYNDZaOXcwYXFmUjlJekdiLWJPTDdfQUc2emtad2lHTWVUbG8tNVFjUmJtWGlLZi01cDB2U0I4Ul9KX2s5NWhzMzdQaWRsSmN0a25ZM3Q3QVRueTA?oc=5",
+     "published": "Fri, 27 Nov 2026 10:45:00 GMT",
+     "source": "The Star",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "Sarawak Oil Palms posts higher third-quarter profit, announces eight sen dividend - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYkxHVXo0c1JhLWZSblBQd3FRVXRWWEI5bXUyN0dHZ2FKRWlsWVl6Z1dQV2h1S0w4ZWdOY3pOSkJZbzBvclM3VDd6emdwaXR2cFRIa1d6bV9UU3EzajRFckdVV2d1VERNVGNJVHlkZjJxWWgyRTg2VXl1NFYzRXV4aEFJTVkwWVFWc2NFNC1iUlAwcXZD?oc=5",
+     "published": "Fri, 27 Nov 2026 10:42:11 GMT",
+     "source": "Traders Union",
+     "tags": [
+      "Results",
+      "Dividend"
+     ]
+    },
+    {
+     "title": "Sarawak Oil Palms Q3 FY2026 Revenue Up 29% to RM1.73b, Declares 8 Sen Second Interim Dividend - Minichart",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdUw3aDdiaGl0Y1c4OWNma3Rna2RZOW1VWFUyS2FqemNnaEVnZmFMZ2lTSjdhc3lBUTh0MThwUVd4VzlWZGNVMjdBaHlzcWVWNlB0OFdUVWtVb2N0YjRQczNrTkh2aDRIbWNyU1d4UUxCaWlCaVk1d01QUm5Yb1lCa1AxRDJpODVoNG9OQW9BN0podDQ3WHdRdFhCUVFhQ0RMLXdPZ25qdTA4ZTQzLTh0TjgtTlZYa1VRYTcwcTZpTkNyV2JqMnlOM2R0akNEdnpOcFUyTldvdktIWHJpeDljMUtodEh2RG9ab1Nmc2hRLTVzYkhlVVMwLWplbUU5NjFKU25v?oc=5",
+     "published": "Fri, 27 Nov 2026 15:08:00 GMT",
+     "source": "Minichart",
+     "tags": [
+      "Results",
+      "Dividend"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9059",
+   "name": "TSH RESOURCES BHD",
+   "short": "TSH Resources",
+   "sector": "PLANTATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/9059",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 793785,
+    "daily_move_sd_pct": 1.82,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 1.08,
+    "prev_close": 1.09,
+    "change_pct": -0.92,
+    "day_high": 1.09,
+    "day_low": 1.07,
+    "volume": 895900,
+    "price_time_kl": "2026-12-04T14:39+08:00",
+    "currency": "MYR",
+    "spark": [
+     1.09,
+     1.09,
+     1.09,
+     1.09,
+     1.09,
+     1.07,
+     1.07,
+     1.07,
+     1.07,
+     1.08,
+     1.08,
+     1.08,
+     1.08,
+     1.08,
+     1.08,
+     1.08,
+     1.08,
+     1.08,
+     1.08,
+     1.08,
+     1.08,
+     1.08,
+     1.07,
+     1.08,
+     1.08,
+     1.08
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": []
+  },
+  {
+   "code": "5031",
+   "name": "TIME DOTCOM BHD",
+   "short": "TIME dotCom",
+   "sector": "TELECOMMUNICATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/5031",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 1555385,
+    "daily_move_sd_pct": 0.63,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 5.57,
+    "prev_close": 5.54,
+    "change_pct": 0.54,
+    "day_high": 5.65,
+    "day_low": 5.54,
+    "volume": 1435500,
+    "price_time_kl": "2026-12-04T14:39+08:00",
+    "currency": "MYR",
+    "spark": [
+     5.6,
+     5.6,
+     5.65,
+     5.6,
+     5.58,
+     5.58,
+     5.58,
+     5.57,
+     5.56,
+     5.56,
+     5.57,
+     5.56,
+     5.57,
+     5.57,
+     5.56,
+     5.57,
+     5.56,
+     5.56,
+     5.58,
+     5.57,
+     5.58,
+     5.57,
+     5.58,
+     5.57,
+     5.57,
+     5.57,
+     5.57,
+     5.57,
+     5.56,
+     5.56,
+     5.57,
+     5.57,
+     5.57,
+     5.57,
+     5.58,
+     5.57,
+     5.56,
+     5.56,
+     5.57,
+     5.56,
+     5.58,
+     5.57,
+     5.58,
+     5.57,
+     5.57
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "Time dotCom’s Afzal to relinquish all executive responsibilities - The Star",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMllpZ1EyUEd4bmlUbUw5RUcxcnZiVmE4T3VPUWZKLUljeW5reFY0TEd6cU9mMWVaa1JJTFZPTUkxb2FVczJSRE1KMjBQTlVrNWZOSGNseEVVN3J6NXBMM1VtUFFGYWlnUjBlUTFWc1dJMjV6a19Qd0drZHRkblpQQzN0MG9zZzNCRU1DWFhiQzN3QmNYbV8tNzFaWk1vRE03VHJYUDc4NTJlT2pOOU5kWUl0VnA5YnBINktfd20yZmZOQQ?oc=5",
+     "published": "Fri, 27 Nov 2026 10:58:00 GMT",
+     "source": "The Star",
+     "tags": []
+    },
+    {
+     "title": "Higher operating profits, lower forex losses boost Time dotCom's Q3 net profits - NST Online",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVFVReFNPTHh6UV95cG5kbnRBZldMYzRKOTh2bnB5c21PNHFZTWk4QWhxU2ROd21OQWhLT0JFeU43dnU5QVpYVFlJNURsYmlhRmZPMXpLOXllbUtqWGlpbDlTNFNRYnBxblRzSDNJMGxpWmY0a0t6bVo4a0lBcHFxOWcwZzQtam9US1RuSmZuZG80LUV6T0h5aEF5NUl4aUVDSmNudDNtUi0tS3BhZTRrSmxJZm1XQ19Dai00V9IBwgFBVV95cUxPcTVYQ0lfUVB0dGp6UUVHQXRtN3FKbUM2WTh4X2hDakp0VWU3WkVPZDZLWGN6UnRjdU5BcDlWVWNoV0xEOW9xRURoRVNqakw1V0pVcjRmeXZ2YjZYNmVOTTZFcmczNDNIWFlERWtfb1RmNi16ODRwcjVlaFU1MGdQQmlYdVNZejhuMkdCbV92dHJxWWpEazJuU09wZXpCUDhRQXVESjBueFFZZGZybkZEeTNZWmdaNVNoX1ZrRUJBVVBzdw?oc=5",
+     "published": "Fri, 27 Nov 2026 11:00:43 GMT",
+     "source": "NST Online",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "TIME dotCom sees stronger 3Q on higher sales, absence of impairment and lower forex loss - The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zeVAwNlJGdGtTTUxwTVRycm9fUEVBbXd5NGNVVThoaFpRNU9QSGNXOGdiNmxNYnNjNTlQRHk4bFZNUXpyMnlCWEthU2txN1Rr?oc=5",
+     "published": "Fri, 27 Nov 2026 11:27:15 GMT",
+     "source": "The Edge Malaysia",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "TIME dotCom 9M Profit Rises 13% To RM366 Million, Revenue Hits RM1.4 Billion - BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2xacjh4UXFLbzA4X1hFUjFIWG1faWFGYnZxSWNEYWM3ZXpLU1l4X1YyazlZWmlRblZXcU8zNHoxbEtBYTVHOWxIalhaZkhMX1MxeVAxcUJnNzdWMldTWUc3YTVQejdKNmhPbVhQUjZ2NUxWZ0tUV3d6bmZWTC1sVHJYcU5va04ydXhjUmI1MExjYno3VUtHcVFXOGFsaEVJS3ZMUkcxZHpvSTFzMktiRXZPN3g4ZE5XT2dz?oc=5",
+     "published": "Sat, 28 Nov 2026 08:13:00 GMT",
+     "source": "BusinessToday Malaysia",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "TIME dotCom’s earnings momentum remains intact - KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX19kWHBvR29RM09LcHZGSXRSci01QWZvQ3NOZVNXMnc2RDZKRkpoT3UzSzlESHJfUk1tallnaTRpZDhrV3N3Y3JZNXRSSmRzZlY0YURobzZkbm1YQVFsNFVONjBmLWlSYV9pSkJzcEVxQS1mLVVwbnRUUHdXOW0xeHhUaUN4YnFPVk9iV3FDSW9zYlFjdjJYZE1RU2k?oc=5",
+     "published": "Mon, 30 Nov 2026 23:24:18 GMT",
+     "source": "KLSE Screener",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "Time dotCom registers steady growth for nine months ended Sept 30 - The Sun Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGV3X1pqNlMtWXRTUXZNdk9XTDhFX0tQTHBOdi1BdURXNVYyOVQtYm1qVnhVSUxkWUJwOVRQSGJhbFQ0ajk1V0xvbnlkV2VuNW0tODQ1Yzk3QUxxOWRYV2VnOHBsX0Q2VmRnYTJhOTN4WEh2MTBpRHFLWkRqYzlBUEJlcGhCZDVZZ0dWdk5oMjVSMDI3bDNEZg?oc=5",
+     "published": "Sun, 29 Nov 2026 10:53:00 GMT",
+     "source": "The Sun Malaysia",
+     "tags": []
+    },
+    {
+     "title": "TIME dotCom’s earnings momentum remains intact - The Star",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcW9ZandsemNfRHdSa2lBYkxUZDVWdkJxUjBaOW00QUdjNm1Cb3pCVlFtZkJkVGNmY21sRGl0Rm5wdlZHRVRybkVaMVJkd0lOTExzSlp4WUtzRlN6QVByUzFBQnU3VXFUYWFQYXNCOFhaeXBIY3RjWkhIMUIyWDBBWTdaVFpZZl9xSy1DRFhrdWVXNGFvZHhaLVpfUkU2a3FwdF9WeS1kZlBsUQ?oc=5",
+     "published": "Mon, 30 Nov 2026 23:04:05 GMT",
+     "source": "The Star",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "TIME DOTCOM BERHAD Announces Redesignation of Encik Afzal Abdul Rahim from Executive Vice Chairman to Non-Executive Vice/Deputy Chairman, Effective December 31, 2026 - www.marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRVE2WDBuNkhmQmlJcEtoNmdibVFtaUZOLVBmb19yN01kQUcyazBfcnVvd2VqLXp6WWVTdmtwS3k1OHJ3VW9fdlZqOUNXTERFV3BZM05qVmJCQVpOWEFlYXZXS0NaZk5pVTBRQnFudm9NODc1Q1R3cFE2V19tYlprWEU4aVNUaGoxMWU0UmlwekEyQ0Jvb29WOUlwMHJWOXloT09jTXlrLUVGT3d3dm5ZOUR5a0tmZzRKUlc2eXlIdEhiSjBJM2hiUGxSazE1eGNoT29xd1VYV2JZbWtITlhiUXhLaWFzeGp2?oc=5",
+     "published": "Fri, 27 Nov 2026 10:51:26 GMT",
+     "source": "www.marketscreener.com",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "code": "4863",
+   "name": "TELEKOM MALAYSIA BHD",
+   "short": "Telekom Malaysia",
+   "sector": "TELECOMMUNICATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/4863",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 4901700,
+    "daily_move_sd_pct": 1.41,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 7.36,
+    "prev_close": 7.48,
+    "change_pct": -1.6,
+    "day_high": 7.54,
+    "day_low": 7.36,
+    "volume": 1633000,
+    "price_time_kl": "2026-12-04T14:39+08:00",
+    "currency": "MYR",
+    "spark": [
+     7.54,
+     7.49,
+     7.49,
+     7.42,
+     7.46,
+     7.46,
+     7.43,
+     7.43,
+     7.42,
+     7.41,
+     7.43,
+     7.42,
+     7.42,
+     7.42,
+     7.42,
+     7.4,
+     7.4,
+     7.42,
+     7.42,
+     7.4,
+     7.4,
+     7.4,
+     7.41,
+     7.38,
+     7.4,
+     7.39,
+     7.39,
+     7.38,
+     7.39,
+     7.38,
+     7.38,
+     7.38,
+     7.38,
+     7.38,
+     7.38,
+     7.38,
+     7.37,
+     7.38,
+     7.38,
+     7.38,
+     7.36
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "Telekom Malaysia to own, operate RM2.7b Salam submarine cable system for 25 years - The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJRFZlQWIwczJFYS1KQ1F4aTlLYlBKdzBwTEpWeWZFLUhmeHFqbDFJeTh4bkRNY09PTU8wdkdmcW41WWptLVZ3ejgwZlZ1dmR4?oc=5",
+     "published": "Mon, 30 Nov 2026 13:03:25 GMT",
+     "source": "The Edge Malaysia",
+     "tags": []
+    },
+    {
+     "title": "What’s up with… Ericsson, Telekom Malaysia, Verizon - TelecomTV",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnlFVXhNMWh1OU5QU2Zic3UyVEd0Qzd0aExiRXVfRW82OU83SVphZWluaGpUUTJhbkxyZUgybWd3Rm0wMmtuZkstRW5ka1ZaTVQ4S2c2MEhfcHViSmFyYVM2S1VqVHF3OGtfYUoxTWJQUW43cG8zVUg4ZDFORmhsS0E1NC13SnhCY2ZzaE96MFBDdDZHY3dB0gGcAUFVX3lxTE9QV3BQWU1vWVI0RXBEQXpzamdvamFOdElQYjJKSVcxeUtMazR2SGtwemJveEd1dW5ZQmotMnBUSVJkQTQweThnZWRQT1ZsWk9QY2RzR0tLZkc1U1I0MkJnVzJ1cmRVWW5NVkJBMlpIV0N4UjhFZzhnN0NQeG5wRjg4MFp2VjRzQy1qeTJhbmdwakpEN2pKT3FycXFPcg?oc=5",
+     "published": "Mon, 30 Nov 2026 15:52:22 GMT",
+     "source": "TelecomTV",
+     "tags": []
+    },
+    {
+     "title": "PWR 2030: Telekom Malaysia’s Blueprint to Power Malaysia’s Next Wave of Digital Growth - Telecom Review Asia",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWVRFWDJVTkgzbk5lWXQ3cV9qakxpSVR3VS1ySVB4V0VYbTVhSE1Ta2VmNDBwbHhZOEZkUF8yT2pDb3poRUtOOG8xUi1PT19peTVXSzVxY0hwMENncVZlWlJ4ZFctRkZzUHZpNGdzUi1jTWo1MXlIYUpFRXBtOFB6OXhvYWh1T3h3UzVBYWQteEJaM0lWb0NMX3JFck9uRTlteGF6OXZFWmlKOTZGZ0VDbnVpeC15ZzFuWGpVOWZWQjBJMzJsSXhHS1FqSDA4bk1CbC10VVVBemI1Y2JLaHlhTQ?oc=5",
+     "published": "Fri, 04 Dec 2026 04:56:03 GMT",
+     "source": "Telecom Review Asia",
+     "tags": []
+    },
+    {
+     "title": "Telekom Malaysia expands digital ambitions into robotics - Developing Telecoms",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNWFrZ0M3cEo0LWY0TXctMFBqdG9FYlBuazBkc3BiMnVLZlhjSlB0Z0h6T1NaTEM5YjRQTmxHRTlQVEVYYzlIYjBnTGJFVWRLZ1cwb1dhVzRDLUdseFB1Ukk2MFlTcGZoWGRLNlVfNGRfaG90OVBLQ1A0UmJmYWs2QmRpZTBtZUFsWVlWcy1RRlVaWEZfV1ZNN08wdGtmMW9vT09wUHlGNS1oSU42UUF1UVZCMkVhdkMwdkRJMzVMd2Z6Tk9IVkJjWXhZRHVQTWxSMml5ZnhR?oc=5",
+     "published": "Mon, 30 Nov 2026 05:34:29 GMT",
+     "source": "Developing Telecoms",
+     "tags": []
+    },
+    {
+     "title": "Telekom Malaysia Partners AGIBOT & Swancor to Advance Robotics Ecosystem & Commercialisation - The Fast Mode",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT1NhUzMzOEtNbVM4NzFPXy1XNnZDLVhhaDN4MDR1SVlNQlpuN29sRktOd1VFVFpJUXdEQjdaSmZiZkUxbXRsTGctd3h4YjB2cTRRd1ZaT2lVaG9VOTIwOGt3cEV2Rzc0Z0pkRFpCd3hvRzZiZVFVVzVTMWRjYjFYTjc2eWhFS2ozalBSSmlzUkl0ZHUxeDlSQ3l5cnJNcGs5SmtoSUMzSS05OXZUUFYzRllNcmk3QjRQYmR3UmVrbVA3SDJ2aDdPRFVoRmRJLW53MjNiX095eDkzTEU?oc=5",
+     "published": "Tue, 01 Dec 2026 00:06:14 GMT",
+     "source": "The Fast Mode",
+     "tags": []
+    },
+    {
+     "title": "Telekom Malaysia Wins MYR 2.7b Subsea Cable Contract - Retail News Asia",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUmNMWDBTdlFRb21yMlhMSlZieWlaektraXNDUkhZN29ZZ2Y0b19BQU1TSGRpUVdSTFVSY0MxZ0k4OWhENEJNZ25yelpIcVptQ2M5Z1VJRjlTMjdZb0gyQnZLQnJTSnV5clh0UWs0SWJkdU40cW1pVl84czlQcTVka1V3?oc=5",
+     "published": "Mon, 30 Nov 2026 04:57:25 GMT",
+     "source": "Retail News Asia",
+     "tags": [
+      "Deal/Contract"
+     ]
+    },
+    {
+     "title": "Telekom Malaysia, Genting, IOI Corp, MN Holdings, Mah Sing, MSM, Berjaya Corp, UEM Sunrise, IOI Properties, Tenaga, Mega First, Axiata & Zetrix AI - KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMmJOSW1pUEt1SEI2LXdBMlJPSUl2N0VwekJMbzJMYjJYaTkzYnp3WW01UjdEU3pCdjM3VmFMWVdxSmcyV1hFekg1dlV5YUhrd3FyWU91M19QbE1mLVVwcVoxeFNvdjJ6Y0ZfQ3pRNFFOcnhnTkU0MFpHdHJvQ1lqV1dHRkFDTk9MZUJLVWx3SERYdU1LUDhUN0s4emRsZDU0MjBFVVhFQkZ1ZkMzaUUxSjVrR3lQdVZJUmVDOFg3STJwTnhsOExfVXQ4Y3FvYnJ1cHZFckJvcXdGdDFBNmsyWVVrWVpYaTRMVURYODRDejM3c25GTE1XLVpGSlUzNmtYOFlUdGl3ZW1zUmFnN3ZqdA?oc=5",
+     "published": "Mon, 30 Nov 2026 14:57:05 GMT",
+     "source": "KLSE Screener",
+     "tags": []
+    },
+    {
+     "title": "TM unit in RM2.7bil submarine cable project deal - The Star",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc2ptRWlEQ0s4QTBSYlV6YmR4Q00tbGNPcHM1NlVUZ2FwUkN6eHpYZG1fMzlQTjQ1X1pSNnBsaDV4OEplQXlaU1UzYk9HeHZ0NllXcm1CZ2c3WEJMOXBxcHhDc0hjeUUwcmxWdTFURDZMdXMyV1hBTUtnT0ZyM095TTBVWnE3MmVMMHZ3ZkJSTWN3SE5xYi1fNkt6U1Vlbmg2Mm5ZdmZKMUdYUHhF?oc=5",
+     "published": "Mon, 30 Nov 2026 23:04:05 GMT",
+     "source": "The Star",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "code": "6012",
+   "name": "MAXIS BHD",
+   "short": "Maxis",
+   "sector": "TELECOMMUNICATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/6012",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 3000020,
+    "daily_move_sd_pct": 1.44,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 3.73,
+    "prev_close": 3.63,
+    "change_pct": 2.75,
+    "day_high": 3.74,
+    "day_low": 3.63,
+    "volume": 322000,
+    "price_time_kl": "2026-12-04T14:39+08:00",
+    "currency": "MYR",
+    "spark": [
+     3.67,
+     3.67,
+     3.67,
+     3.69,
+     3.66,
+     3.68,
+     3.68,
+     3.68,
+     3.69,
+     3.67,
+     3.67,
+     3.68,
+     3.68,
+     3.68,
+     3.71,
+     3.71,
+     3.71,
+     3.7,
+     3.71,
+     3.72,
+     3.72,
+     3.72,
+     3.73,
+     3.73,
+     3.73,
+     3.72,
+     3.73,
+     3.7,
+     3.72,
+     3.71,
+     3.71,
+     3.72,
+     3.72,
+     3.72,
+     3.71,
+     3.73,
+     3.73,
+     3.73,
+     3.73,
+     3.72,
+     3.73,
+     3.72,
+     3.73,
+     3.73,
+     3.73
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "Maxis expands GenAI education programme with practical classroom applications - Telecompaper",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlZ3dGdSdW04ZXRvaUlaQ0syX1c2QWdsQncyWm1ucXRFYjVDd3QxSzVRSl9hTTVOcEtCNXF3YVdTdEFETDdwV3pRdEVtYlQ5RDNGYkw1RUNLLVVJQVJNaThMd2tQZmNLUjR3M3VrczY4T2J1Vml2bDVkUXNHM0Vnckd2NWF3eGJuMjZKQmZ0WnlzbzNxMWk2SGh2dWtPeHMtNl9Pazh5eFJoWXVSRWRvRDdzZ0paN0xuX0FSTg?oc=5",
+     "published": "Thu, 03 Dec 2026 09:07:33 GMT",
+     "source": "Telecompaper",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "code": "6947",
+   "name": "CELCOMDIGI BHD",
+   "short": "CelcomDigi",
+   "sector": "TELECOMMUNICATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/6947",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 3642540,
+    "daily_move_sd_pct": 2.19,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 2.33,
+    "prev_close": 2.33,
+    "change_pct": 0.0,
+    "day_high": 2.36,
+    "day_low": 2.31,
+    "volume": 1317800,
+    "price_time_kl": "2026-12-04T14:32+08:00",
+    "currency": "MYR",
+    "spark": [
+     2.34,
+     2.35,
+     2.34,
+     2.34,
+     2.34,
+     2.34,
+     2.34,
+     2.34,
+     2.34,
+     2.34,
+     2.34,
+     2.33,
+     2.33,
+     2.33,
+     2.33,
+     2.33,
+     2.34,
+     2.34,
+     2.33,
+     2.34,
+     2.33,
+     2.35,
+     2.35,
+     2.34,
+     2.35,
+     2.35,
+     2.34,
+     2.34,
+     2.34,
+     2.34,
+     2.34,
+     2.32,
+     2.32,
+     2.32,
+     2.33,
+     2.32,
+     2.32,
+     2.31,
+     2.31,
+     2.32,
+     2.33,
+     2.33
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "CelcomDigi stock: Q3 net profit rises 20%, dividend declared - ad-hoc-news.de",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcE5GaUJqaUtYV1ZYNkRrSU04RGc1dklHcTNkd0RocW80SFgwdzJnX1ozT2J0aGNpTFpmYkxZbUN1dnAtZ041bEFrQXcyTHFiV0RPVTk3dXJEbDZpWXU2eHhxWHZyVk1RMGlhRkdPN01yenh2bnhTeFVwNXJVTjhsSGo1eVZ4NmRacFIwbGtNWjdFRTZlOHZ0Qy1uaFY3Z1Zxb3NYV1BmS05RcnBpd3ZfU1BKVFI1YVk?oc=5",
+     "published": "Tue, 01 Dec 2026 01:52:46 GMT",
+     "source": "ad-hoc-news.de",
+     "tags": [
+      "Results",
+      "Dividend"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6888",
+   "name": "AXIATA GROUP BERHAD",
+   "short": "Axiata",
+   "sector": "TELECOMMUNICATION",
+   "klsescreener_url": "https://www.klsescreener.com/v2/stocks/view/6888",
+   "stats": {
+    "days": 20,
+    "avg_volume_20d": 11185430,
+    "daily_move_sd_pct": 1.62,
+    "as_of": "2026-12-04"
+   },
+   "quote": {
+    "price": 1.5,
+    "prev_close": 1.5,
+    "change_pct": 0.0,
+    "day_high": 1.53,
+    "day_low": 1.49,
+    "volume": 2565400,
+    "price_time_kl": "2026-12-04T14:40+08:00",
+    "currency": "MYR",
+    "spark": [
+     1.5,
+     1.51,
+     1.52,
+     1.52,
+     1.53,
+     1.53,
+     1.52,
+     1.52,
+     1.53,
+     1.52,
+     1.52,
+     1.52,
+     1.52,
+     1.51,
+     1.51,
+     1.51,
+     1.52,
+     1.51,
+     1.51,
+     1.51,
+     1.51,
+     1.51,
+     1.5,
+     1.51,
+     1.5,
+     1.5,
+     1.5,
+     1.5,
+     1.5,
+     1.51,
+     1.51,
+     1.51,
+     1.51,
+     1.51,
+     1.51,
+     1.51,
+     1.51,
+     1.5,
+     1.5,
+     1.5,
+     1.5
+    ],
+    "source": "Yahoo Finance",
+    "delayed": "Delayed about 15 min"
+   },
+   "news": [
+    {
+     "title": "Axiata announces changes to senior management team - The Star",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHc5MkwyRVdyMk1GVVNXOHJOVEE3WFlENGtGQVpqaGdOTHIyRWo2eUlyQWR3S0llSHJEWGZBdnR3YWFCZVl2QU9OME9NaDluWDZ0d05XMllMdVhvLXdHV3d2b0wzdXVsZFduV0hRSElrRlN5Nm8tN1BrTVJabjNlWFRhWHhKaTJJa1ltMGxfVjhRdnVWemRJYV9CcW9ud09SLVh4clFWbGpDdmFfY2tkbw?oc=5",
+     "published": "Mon, 30 Nov 2026 12:40:00 GMT",
+     "source": "The Star",
+     "tags": []
+    },
+    {
+     "title": "Axiata returns to black in 3Q as higher revenue more than offsets larger impairment on Link Net - The Edge Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12QUJaMmJZYktndlZDbGsySUxqX3FhbTN5aDA4REdac3ZZLVZuLTJjMUIxc2hBYjE1NXg4OG9XUWxzOVJJSjBGcGp6Q19SQ1lf?oc=5",
+     "published": "Fri, 27 Nov 2026 06:56:05 GMT",
+     "source": "The Edge Malaysia",
+     "tags": [
+      "Results"
+     ]
+    },
+    {
+     "title": "Axiata Appoints Komathi As New Group Chief Financial Officer - BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFlVZ0cxNmd2LVQyOHVrRnRraktMZEZmcXlsSlN5aWRueV9keEFlNUdfU044dXJ1X25ZU2p1Y2NFVDc2SmdBT0VnNWlvOTRlLUhTZ2ZLN0wzSVNUY0xaTHFfdlQxcUZJLUlxMFVYVHZRX2FjdUd5b29zY1dNVFFLR0ItbUJPSDhLY1lERUpSTDFzSmlKd2VEMEJJUGZRVGJSOHNNQTd0bWM?oc=5",
+     "published": "Fri, 27 Nov 2026 08:31:50 GMT",
+     "source": "BusinessToday Malaysia",
+     "tags": []
+    },
+    {
+     "title": "Axiata announces two senior management appointments - NST Online",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMHA0S0E0UTJ0THFjS2xUSGUybm54MVl1N1BqWFV5dHBOQkE3VWI3OUFhaXFMNEVzclBNT28tMVdTOW5fWGEzbU9aLVBHeGV0bThraHpEZXNtMl94dngtbW9YWUdpemRhM0JDbTgxZlRjZ3NBVU52VnctRVRqMHFfX2FqU25OdHdCTnBXWW83VjFORTVZWVFfX3lqOVNpNm4tNi1qZDAzVGFET2FsR2fSAbMBQVVfeXFMT0hNZXdtd3ZRaktBamE5S3FGNm9mSGpBa3gyOFBodDNpSkhFTEZlRFRpODZJc0NmSEJxcEZDT0s3bTBZeGREc18xSG5paHpvRGQtU0hLd1FJVzRMQkFfTGxPNVM0eGZXUDJNaHk3ZnV3c1ZaM3Mwc2d4TUJFb2ptbHdCYl9XSndLbGpIdUh6Zk5oNjJPSzl3WU9qZS1fZEM3Vm5FMzQ2XzZCVjZZR1VQQnRzTHM?oc=5",
+     "published": "Mon, 30 Nov 2026 10:51:28 GMT",
+     "source": "NST Online",
+     "tags": []
+    },
+    {
+     "title": "Malaysia's telco Axiata names Komathi Balakrishnan as CFO, Raslan Haniff as chief people officer - TNGlobal",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN1kwbURubUhBaDlvR3ozdnJKTWR6U1lmTjF4cXJ0WF9CSU9maDZqaTRQWlFrZng5MDNpRFRTN19CcjRHYUFIYXdNMS10NnQ1M2pSR2x6enRvTkNST2JiM0QtdGhzVnVBYmV1MElMOGFySGRWUlV4eWo2eEg5aXZvUlJYTjZXVlYwa3kzbFBoOU0yYUJSeU1GOENDNzZZaXphM081WHdvYko5RHd0YkUwSHpNRkE2UHlfOHpHY2pWcG5SQjhDRHNyMjBn?oc=5",
+     "published": "Tue, 01 Dec 2026 05:30:36 GMT",
+     "source": "TNGlobal",
+     "tags": []
+    },
+    {
+     "title": "Axiata, EDOTCO advance multi-jurisdictional transactions - Law.asia",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nV21VaWF3Yl8xSmxtR0M4TzM3MGdPT1N6LU1zYlY0eWxMUzdYMFNlU29fUXEtRDFweHNRSExTRWlEaDF0X0tIUmNxUFFDcjdoUlE4TmQyYWVTSE83ZHR3MmtPRk50WjdpdXFnRU8tTC1LUQ?oc=5",
+     "published": "Wed, 02 Dec 2026 08:03:16 GMT",
+     "source": "Law.asia",
+     "tags": []
+    },
+    {
+     "title": "Axiata announces changes to senior management team - KLSE Screener",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT2xmTjc0M0xocVNGUkNEOW45UU1MWkZhRVJRcUNQd2k4ZS13TnhNTjhPY1ljelVpeXR1ZjZwd1hSZHI1TWNxdXduQTUxYjdSUXd2NTVWOUNLbmRESW9PdkZSYkJnUXZZMHdWWUtRSHpoZ0cwcUo4R1V0ZkJUTFNfckU5WnBvOVhpRnpuNkx2TFk5LXNHME11ZG9ZeGJCdVdGVnc?oc=5",
+     "published": "Mon, 30 Nov 2026 13:04:54 GMT",
+     "source": "KLSE Screener",
+     "tags": []
+    },
+    {
+     "title": "Axiata Group Posts Q3 Revenue Of 3111.8 Million RGT - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc09ldWZoOEJ1VlBUWXdUR2ZzN21SdlBOa1dsdUhVc0hiRHJTZS1Kd3doTnB4TXotNzczdjBFcFJFY1FDeWFTYWFCdC1ScVkwY2ZmSi1NRlhRYW1Qd2VZdE4xT3JiTE55cnpIMXFFSnJ1WDhMbE9jWXhNWmNkZmRzcWY4LVpRRXpRWENfUGd2dFlGTVJJTkxGdVBWY05ZOElOTnoxWWt6RWlEalc2M3ZtVWtQdzhEWl96a1R2d1hB?oc=5",
+     "published": "Fri, 27 Nov 2026 08:05:21 GMT",
+     "source": "TradingView",
+     "tags": [
+      "Results"
+     ]
+    }
+   ]
+  }
+ ],
+ "index": {
+  "name": "FBM KLCI",
+  "price": 1582.14,
+  "prev_close": 1602.7,
+  "change_pct": -1.28,
+  "day_high": 1600.76,
+  "day_low": 1582.05,
+  "volume": 0,
+  "price_time_kl": "2026-12-04T14:38+08:00",
+  "currency": "MYR",
+  "spark": [
+   1597.3101,
+   1599.47,
+   1597.6801,
+   1600.15,
+   1597.86,
+   1596.37,
+   1592.33,
+   1591.3101,
+   1591.79,
+   1591.11,
+   1591.11,
+   1591.04,
+   1588.5699,
+   1587.71,
+   1588.02,
+   1587.83,
+   1587.8,
+   1588.33,
+   1589.13,
+   1588.61,
+   1586.79,
+   1586.66,
+   1587.15,
+   1586.67,
+   1586.72,
+   1586.39,
+   1585.9301,
+   1585.3,
+   1584.52,
+   1584.76,
+   1584.91,
+   1584.65,
+   1584.9399,
+   1583.86,
+   1583.6,
+   1584.25,
+   1584.24,
+   1583.28,
+   1584.1,
+   1583.9301,
+   1583.64,
+   1583.35,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.76,
+   1583.64,
+   1582.12,
+   1582.14
+  ],
+  "source": "Yahoo Finance",
+  "delayed": "Delayed about 15 min"
+ }
+}

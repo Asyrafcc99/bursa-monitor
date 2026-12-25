@@ -1,0 +1,851 @@
+{
+ "updated_kl": "2026-12-25T15:34+08:00",
+ "rules": {
+  "volume_multiple": 2.0,
+  "price_sigma": 2.0,
+  "price_min_pct": 3.0
+ },
+ "alerts": [
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "5321",
+   "type": "News",
+   "tags": [],
+   "text": "Keyfield (5321): Keyfield International Berhad Market Cap – MYX:KEYFIELD - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzTEJUNVJhOU8yMmtpYVBhV0tEMWZSSWVKNmdXdjRoYzJJTHA4WDNMV3JSU0stVUxpYzl1YzZJYkpHVUVJelFyM3JiT3hsajZvdlRFbkpESzdSaGVZbWFOQVlaYzI5cnR1aDZhTFlWZ09pZHZuMXNYbWVNOA?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "5141",
+   "type": "News",
+   "tags": [],
+   "text": "Dayang (5141): Dayang Enterprise Holdings Bhd. Market Cap – MYX:DAYANG - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NYXZaYXZwTlpkZktrQkZSbHIybWRoS3Q2b2djeVlUOXJJaWdlNW11SWowb293N3lpblRYSlQxZmNibzgtamxsellnRTBSck1RQnVDNk9FX3VwYkZUNE5xdTdCVXJVZlVEa253UXg5N0JCaVVaQk4yQw?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [],
+   "text": "Yinson (7293): Yinson signs RM15 bil oil-processing ship deal with Brazil's Petrobras - The Edge Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LLVptQ09xSWoxQzVIZU1VYllpT2lYUmpYZTlHV2stLUNCUm4xX3Z4VnlTWXVNRkVtbWhLSV9NRTFkaVpqMHIweE93U3VxaXZj?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [],
+   "text": "Yinson (7293): Yinson strengthens order book with RM15.1bil Petrobras deals - The Star",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMU1YdXRNQXNua21uVW55MXpFTUE1Y1lTUU1HQTdGaXloSFpwMDVQTkwyX25PV0c5Q2p4MC0wV2JuUFNGVEZTbGxDeVJVbmo3VkVfM1FROS1XMkZveko3TlcyTXZsMEwzOEdkR3BPei1TdUI4OTdGQWg0cU9aU2RkTk81MTVIY3FzQlczdWVKQXpRM29UX3NBTDZLakwzemdBQjdKdW9RNFJoc1hiWThEYlRWWHUtRjdjTlo4aA?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [
+    "Deal/Contract"
+   ],
+   "text": "Yinson (7293): Yinson clinches RM15.1bil FPSO contracts from Brazil's Petrobras - NST Online",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcUE4RDhHQjNLbFVqN2xFMWdBaEx6Z3F3UjBMOXpyVG9oNkQtNFdIR3FNVVpVZU90UHZiSThiUjJ4R3pJSTJhSkQxSV9lTDhpb0lvZWtIVVdEV2JJdVJkeGYyeGFrb0ZBS29IeVNRRldiQ3YtWVpVYVNNSW5icldVQjhCVEdhajA0NjZGZlBrY3RfOEJZX2hicEV4TFM0ak9xbTB0b2tPXzNoYlhqVktSYm5UNEZEZ9IBuwFBVV95cUxQTi1MTmZYTWk5R015Q1RwdzBLZWxuTkR4RjI0MXhZcExyalpFOVhzY3d6ZTRFcDNreWFaSkdtR1hLSWY2Zk1LRXVtSWVUR0UxRVotYnpJTW9ZdE42ZTJERFpJMTlyREdGOTRncV9mMGpLS2FmTEYyVVFyVzlSRERRcHVUUVdkRkJqUjJrWDB2VnIzdGNFcEExakVLeTRIQ2ZjcHdrbmVfNWFHaHJNV3JjQnZBLUJzTnNwajVR?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [
+    "Deal/Contract"
+   ],
+   "text": "Yinson (7293): Yinson wins RM15.1b Petrobras contracts for FPSO project in Brazil - The Malaysian Reserve",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUVhNdUFjWXN3X0VfTVZpaEItWlRKb3UzdHRMYjZIazBjaENfMGZFejRWTzRXV2tod3B2OGlpSHpNNGxCZS16NEZhVG1lVmwya2V3M1U4WXByTmN1Nzl6TWZtVnVNa1ZqYkYzUVpDQlVza2lnQUQ3elljV1pkSnJrRzM3OGVxOWtudG1BTFVvNkdUQUJGVEVESXQ4dWxuQ2RTVmxGeFd5R3ZwR2JicnhN?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [
+    "Deal/Contract"
+   ],
+   "text": "Yinson (7293): Yinson Secures RM15.1 Billion Petrobas FPSO Contract In Brasil - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa21zUi1KUm9mVEpucEt2MXowaWQwVFZNSjh1b2pHY0h0UUgxY1pDeTlxWjE1NWx6VWJfcWZZaGlid081Z3VzSEQ1MDNlaXZfVUV1QzRnbTRiXzg5WEQ2MFQyUUtybVc1U0s3d0g0Z3hOZ09maW5lNzJnd2ticlNXTG5RQmV0RDR3bjhaN0FLV3E1ejIzdWpzSWtaVmdlek51NThaRDdKcXU2V1k?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [
+    "Deal/Contract"
+   ],
+   "text": "Yinson (7293): Yinson Production wins Petrobras contract for Albacora FPSO - Upstream Online",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUUZvR3ItVXJBZkpPb0swNkphYzJoR25ZVlVmUUlwRlB6NUpITzRFb3EtbzlTT01LdEJKalNDTlB0M0hsWHpWLXdFRlRqem1RanpOa3FiQ005OGZ3YjFUejQ1by1wV3pnOHpuN1doTXVXcW5zTEgyQ092VnduYzdqV3AwNE81aGlJRnRDZC02NVcxYUNLVUVCbWhUVzFZNFRKSWkxQkxIdTBsU0V6Ukp0d0tSNkp0NElsWkg0?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "5243",
+   "type": "News",
+   "tags": [],
+   "text": "Velesto (5243): Velesto Energy Bhd. Market Cap – MYX:VELESTO - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MTUppaHl6UWwyXzMyVkdpZGNGYnJTeERBTTZBVEE3bTBNSktoLUN3cHR6TFRVWWxvWkxoeE0tSWNnOGppM0YwcnFubjRoYlBVV2VmZHB3bmo0WkVMR0ltbjhkV3B5Z1ZZOTFDRkVybW54SDhzZTVoY2dn?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "5218",
+   "type": "News",
+   "tags": [],
+   "text": "Vantris Energy (5218): Vantris Energy Bhd Market Cap – MYX:VANTNRG - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sOGZvN1ZzVmUtdGp4a0hwODBEYTJwN0h3dnkwbTlSV3ZIQW9oZXpCdjlqd1VLcDlrQUVaMTcwaERLZE1nZUdFaExBXzlWZVB2N3BsQ1l1c3NwU2ljZ3lxbWp3eGNrZDk3OTh6UVFvU0J2YjU5VW1yU3ZR?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "2445",
+   "type": "News",
+   "tags": [],
+   "text": "KLK (2445): KLK, Carlsberg Among Bursa’s Leading Gainers - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR3RYSXJRTk1WT3FucElMNmItdkJ3a0pVaXRrTU1FU0Rwb0FuWVdEeGhOSlpIaE1Fc1BLNXdPaEN3Q1oyeXNrX0xMbnJ3ZHpiYkliTjdmM0pxQWtkX1Z6NFMtRER1VTFKZmI5eGhCNVJ6bmtFMk5OM0o2ZGRIakdJSThxanJvOEJMV0J1SHI5a3U?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "9059",
+   "type": "News",
+   "tags": [],
+   "text": "TSH Resources (9059): TSH Resources Bhd. Market Cap – SGX:TSH - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1dXhhVVNSOE5JSExON3Z1Sm5UdDg1NDQ1LWY5eVhrbWRnb1d5TmI4WmVwWDhpSjZmTjAyMXZoSlMycWgwRDdTUU5PSEJfQVdUYzBGRS1jekV0YTNNQ0o2T3V6NnZ2ckVIX3JqM2pGX09lSGNo?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): CelcomDigi Berhad Market Cap – MYX:CDB - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NcEpuc2JmVmdhdFBGQnlGOFNmSjJmMnlGR081ZEdyMHo3SkZiMDNJWVB0SXVLdzYybm9wLVRRODNiR2p1RmtSRXBmT3N5MGM2b2c3MnhQLXc4c3JJSWlGUmJrVHU5VVVBNDY5aFNJZ250eDc4?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): CelcomDigi taps KUSKOP tie-up to strengthen local vendor ecosystem and SME resilience - marketech apac",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSVppX2pXODZIUjJ2M1hJNDFfUk1TbHcyZVBmX21naGtQdG1UWkxIdDExbU5EYmMxakJrYXJhalFVeXFpUGY3U2tDWmMtWXByZ1FwMDFKbURadWROZnI5RWtCWDlSbmVJMm1ELWdnWWNNZldDNndXdGNfWDdIV2FkbUZxSkdVd0tLcFVneDN1N2d0VF8yRk1vU04zTV8xREdETGV4cEpYR1RXTGZoRWJITXRpMA?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): CelcomDigi Strengthens Collaboration With PDRM To Combat Cable Theft And Infrastructure Vandalism - Newswav",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU21pQVpoZG9OQnAtckVkbHg0M1dqaXdrcTNhN2w3UUxFU3pyRE9kazk3QmNYVzhZcVVseXhFVkFrX2dUcGhzSWdiRzlNaHo3MjdLSFZRV18wZUphaW9MbXY2bzNUMXcyTHgyTGJ3U1dBOWI1R0hpSGU1SnR5bE5yMzFlOVY2VHBIRjNVbjUtT3FYcEp0Mk55NE1FZDI5YXRZQXBwTC1zVFNZRVZGWU1KOUNIemdzOU0?oc=5"
+  },
+  {
+   "time_kl": "2026-12-25T15:34+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [],
+   "text": "Axiata (6888): Ncell investor Axiata's mobile service to merge - TechPana",
+   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOM0RoSXg4ZlkwNG1QOG5xem10MWp2SFJza2xjcVBsMVFKV2hhOGNkLWR6RVVlcG1iTldYN3NMU25aRXU5Wm9XSm1OYk1LTXVUOFhDR0xGU3gtSHA5N05MMU5qQnREdFpsTW1Db3g4WTVJTE50UnNxcW5fU3lUVTdqWlQtZ3ExWkdwOXhGbDQ5SlNONE5hNzlZVE9Ob01zX3NnQ1BnQnhXNnQ2bWMxRDVackhFUUE4cjQtcnE0WTU0TDBNbEN5LUI3VEpUVTdOZEY3YXd4bDd6MjdNaG5feEZKdGNQMU1fMFcwU0lFMkJEVXZLQzh3UU03NThjTUhCNXlRcjB6ejgxR19GODZIVnFmSEE5bEtTQW5RakpfQ2ZWU29kSV9ZbHlTNUFIWDBrdzlsNHQ2SVk0azF5WWMzY3dlSk1sWTlTcElN?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "5255",
+   "type": "News",
+   "tags": [],
+   "text": "Lianson Fleet (5255): Lianson Fleet Group Bhd Market Cap – MYX:LFG - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0R1BsQWNOSUZ0UDhheXNWMGtvaEJUN3o0RHowQVZNZkQ5MjFFWVFZU00yOThHcEJFQUZqbG5BNjBtUnpfLS1vT0w5SV9SSmk2WE9WVnZuWVJsY3JhTkNNc3k4RHB6bHo2MWE3M3l5bnJwTkpM?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [
+    "Dividend"
+   ],
+   "text": "Yinson (7293): Yinson takeover offer trimmed to RM2.49 after one sen dividend - NST Online",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGlSYndvcWxfNzh1UjVDQTVsNFlaU2drWlBXTjdsNGpGMHVlSHRVYzBjTHU3Tm5HZHdYSXlmV05lNGR5dHJpbGEySWxLSjBaOGVybjBPNS1rM0owajVjRy1McFI4c1ppYUQzdC1LS1MwR25GVW8xOVp1NUZQQkRVU09GLUE4NkIteGc5SUw5dXQ2bXFxRldxbEN1TE53bnFkb2lWcWsyWk9TLXJYWE93S1FSckJLaDDSAbwBQVVfeXFMT2plYlZKRVp1cjNRV1prVkY0cmZoM3ZkRGROV3d2Vi1mOWNsZlRrbVN1QnNrQ3hkcENDbzlVZW4yck9faUlzMFRVOF9iQkNGcWdYZy1YSUJMU2hncmdoMHd2ZHhwZ3I3OWRhUTV5MXhZUUJoZTVvQlMzRC13SC1WM0ZaMktvNjVtNlBmbXJ5SThUZmVkQjE1VnBrUkdaRl92dGZhNXJDaFBoYTg2SmJPdkZDMG1TSmVxNVc2SVg?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "5199",
+   "type": "News",
+   "tags": [],
+   "text": "Hibiscus (5199): Hibiscus Petroleum Bhd. Market Cap – MYX:HIBISCS - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPczZGSXpyV1BYd0Fuc3c4U2tLMkNvRVk2bjJhVzVfVUtscmRZZmJlbHRIdTJLOVkyUjNDMVlUZ3VQajBnckUyX05iaWVJSFBad2ZKYVJnUGhsMEotQjlmTUcwNndoaUl0U3RjU1psRGx1ZjUyemNvNlFR?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "5199",
+   "type": "News",
+   "tags": [
+    "Deal/Contract"
+   ],
+   "text": "Hibiscus (5199): Latham Advises Hibiscus Petroleum Berhad on Strategic Investment and MYR 1.5 Billion Brunei Joint Venture - Latham & Watkins LLP",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSmgwakZfalFYZnJXQkxCUFI3MzVlaHFFVUpqWEFqb2tfUGd0OUtMd3VGSU9OMTJzZ3gwQjRuNXA4UlBrREtFQ3dOam1GRW5oM2hjNHF6eERodlpoVlVmak5Yc0hjVHJtS2hlTHdncEZqQUFndmF4a3gyY0tfdTh6X19aMzhOa0ZzMW9OTDdlS2tFOThTNTVrOHNwaEtrZW92?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "5199",
+   "type": "News",
+   "tags": [],
+   "text": "Hibiscus (5199): EXCLUSIVE: Why Hibiscus decided to go with BIA - The Edge Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vRzJEVXRTTmxtV3VIa3hSai1XNVpNQXJRWHlZVHVEYWo0V3VxRHBzRks2R2FVVTRIdzE4VE9hZV9VVUw2UUFJanRPYzVlSTM5REM0cTRtQTc3S0tIeE50dmhUdzlRX3Bf?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "5285",
+   "type": "News",
+   "tags": [],
+   "text": "SD Guthrie (5285): SD Guthrie Bhd Market Cap – MYX:SDG - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11c19nakhnMXRpMmNrQUMzZDU3VXFzUGQyLWxaV1lwWVE5bEVISzVHdDRTVlNhcjR5SlN5OHB2ZnBrRk56V3I2QkE1VkFGaFBWYjdKVy1vempGd3lZcXg5OC1KODFVWFdPNFg4ZWItazJrVDFZ?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "5323",
+   "type": "News",
+   "tags": [],
+   "text": "Johor Plantations (5323): Johor Plantations Group Bhd Market Cap – MYX:JPG - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlODVQQW9pQUZpck5XWTZDZ1MtOXJMMlJSUHYxb1BTNVVWSm4tZmRSWVRpeWZTMjkyVjNucFlpT2RFNFQtcnFxNnlyNjl1cXFNamVwRDVVcFJxYWlaYTc2RjNWWjJyMFg4MFIyNlJHa0QwNW80?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "2445",
+   "type": "News",
+   "tags": [],
+   "text": "KLK (2445): Kuala Lumpur Kepong Bhd. Market Cap – MYX:KLK - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yczlKdTVjYXgzRVA1dm9nRFpOSXFvQ01TeU9rOVVZU21fWVdJZHpGSU5ZeXNHVmRlSWRnNjEtWlhHQ0drd1pFRkl1OWJIN2N5ckdRLUZTaWpzQnhEOVBDSlR1TE9ORlVmLUlQRGI5NkR3OXZI?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "5031",
+   "type": "News",
+   "tags": [],
+   "text": "TIME dotCom (5031): TIME dotCom Bhd. Market Cap – MYX:TIMECOM - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ibV83V1k3eFh4RTVLeUdZcDU3RFBCWng2bUFLRTJ2R2Y2d1ktN0ZSLUdFQldQSzZhQ2J2bXZXQU1wbHRHdlBoQlhldlY3dEtmampPNDQzUWVKYXJyWi1fdHdWWWFZN1E4TldUZEdZVWZxVUNYX1QtYzN3?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "6012",
+   "type": "News",
+   "tags": [],
+   "text": "Maxis (6012): Maxis Bhd. Market Cap – MYX:MAXIS - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HUjYtM2lreUg2ZkpZU09pX0VpaW44OGVZc1VQY29jRWVEQkE2OWdLR0pUVnFfTFhMaFBnaDAxeFJTVE9qOFpyTW92bmtxZjZ2SDllSjJxMFlCVHd6WnBFRnhiVWtDQ050Qm5TdWE1VE9uUUdCNVp3?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): CelcomDigi teams up with PDRM to tackle cable theft as losses hit RM28.23 million in 10 months - SoyaCincau",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSXJ3a2IxdlVDWlJUX2dYSDI2VVZuZEVoY2pqQzhiTmhTSThWclpXdENyVld0aTVKQXJ4R3l5LVFGS3lIQzN1SUNhOTNhaU4wand1ZlcxZVd1ZHpTYXN6T285V0NzQm9HOFVXSFl1WVc1Rl9KTVUyQmM2bzdGanZMZDEtc3E0eGxrcnl5bEVSc2tNaldKdjNIZ29jOTVDNkYtaWk5bmdOZ3dCd3NiQkc4bkQzeTctTzJGQjMzWFJWWVVrQ2pJZ0JkUQ?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): CelcomDigi Strengthens Collaboration With PDRM To Combat Cable Theft And Infrastructure Vandalism - Newswav",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU21pQVpoZG9OQnAtckVkbHg0M1dqaXdrcTNhN2w3UUxFU3pyRE9kazk3QmNYVzhZcVVseXhFVkFrX2dUcGhzSWdiRzlNaHo3MjdLSFZRV18wZUphaW9MbXY2bzNUMXcyTHgyTGJ3U1dBOWI1R0hpSGU1SnR5bE5yMzFlOVY2VHBIRjNVbjUtT3FYcEp0Mk55NE1FZDI5YXRZQXBwTC1zVFNZRVZGWU1KOUNIemdzOU0?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): Digi Com : CelcomDigi strengthens collaboration with PDRM to tackle cable theft and infrastructure vandalism - www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPU0YxWWpWcUY2ZUZLSTZ1TW43M3dVa0NVQzExRElaTVlaUk9fLVFuRXMxQW9rMTZDajJFaDVCd2ZoZllQLXo0UHlid2Z2OXU4S2VWS2lIMk4yb2dVcEoyNzRnWXFCS3Bma2xxMUtXeDBydjM1TmRPWXB6T1cycjVDbEczMWhDakZ0ZGI0ekJjdmlOWUc4T0RTN2pOblQtb2FoNndCQnk4TERsaGZVLU9aQmxMSGJSckZFcEd0U1ZmczFPbExJYzVWVDRhLThiOFRCaXpYd1ZvV25VcHJfU0hrcHV6UlIwc0xDdE10ODFVNVFHYjQ4ek5WNnEtdjJwdF9JMExpaHZYREpDMDdINlloSThjVEhLdlV5Z2FEMjBseVQybnJoTkx5Wk03YlV2RWJXNERwLVRYSDlDTl9UYzBuZUhSUWpmam9LdmxMbm9jT00?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [],
+   "text": "Axiata (6888): Axiata Group Bhd. Market Cap – MYX:AXIATA - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90VC1vc0NoVFRxTEM2Q21NTnpkYmowcmRJMkNmaG15aXpBd082SkFvU0JEVHFqeVRWaVQ5aG01WnIzdWpteFNOR1l3SzNHQm5QNUROQmJCZTFtLVBwaUMzc3QtVEYyd0NhYlZKb2JsSms5VHBNSzBDSA?oc=5"
+  },
+  {
+   "time_kl": "2026-12-24T15:16+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [],
+   "text": "Axiata (6888): Smart Axiata and WorldBridge Group Forge Strategic Partnership to Advance Digital Connectivity Across Cambodia - Cambodia Investment Review",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOajI3V0g2UFRUT0RZLW5vVUJIaFNpUzdweDlzbUJXVUl4ck1QTVhtZ0stQlFGLTJwYmpUTDBLcDFyeXdTVGYtQ0lJV0FfVVBaZnpQSEhjRVRxOVFyMlBpbG1HTnZHaVU5NElEbGFiUVhSak9qall4RFlabUw0UzZISkxuZ3RNVUVNNlRoR3hSTUQ5OXBweGxVMHg2ZW5ocGhkQ3Jwbm1nVS1pVWtDMmRsQXM0eG1GUG1rX1ZhVjY2NUlKWEhNX3E2YXlxTUdyUElaaVo3Yl9fTXRNbTk0VElnRGF3ckdPNmFZNFRYaXNKZUo?oc=5"
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "5321",
+   "type": "Volume",
+   "text": "Keyfield (5321): volume 66,600 is 2.5x the normal pace for this time of day (20-day avg 38,115/day). Price +0.75%."
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [],
+   "text": "Yinson (7293): Yinson Malaysia celebrates dual recognition at HR Asia Awards 2026 - Yinson Holdings Berhad",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYmI0bmdxSHZ5ZkgwNVpmd1VrUlY3WnJZaXkzWElVRzF3LUNzX0E3S3R1SVNVWGZHTlZnb0xKUmcwWXV3YldyZDVXbnUxLTVFTl9BcENSNnpzN1hGa1pXN1BTZWpOZjNPZWg3SHJmQ3VCMF9LXzUxbF9WRGhwZllUMmljcmM2MHloREJtM1RyRTZyQV84MUZfT0MyYw?oc=5"
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "5243",
+   "type": "News",
+   "tags": [
+    "Dividend"
+   ],
+   "text": "Velesto (5243): 🛢️ VELESTO (5243) — Dividend Payday, But Where Are the Buyers? 👀 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTkpoTWUta1pfaE1FR3RiNmhuMnRzemNmWjJkMWVXdDhvWHJXYl9USUpTRndhd3dOTXJ1aDdhZmZadExfWTVPMXhoUWJVMGc0NWxtN25qTVZvZG92Q2JVQWYwZHJoX0hHSDFNc1F6QUZxeGREWGstcTAwbUFFWTNfOUJ1REtoTk5jakZPTWFDd2Y0WXBiTVJkU2dmSk8yNk16RldXajJCUUJwVjg0ZkhTWE53?oc=5"
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "5199",
+   "type": "News",
+   "tags": [],
+   "text": "Hibiscus (5199): BIA entry lifts Hibiscus prospects - KLSE Screener",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa1F4ZVBHZFlPbXI1dW5fc0xVaHRQTHh2OVlJTldxQVhlZ2kwS2lnX1dLTzJzeGViMnJSYnVQVXN3UTZWRjN5Ym9vb1FuQmJMOXRqeTlRUXNlSmJZUmlNaTBfMmR1M3c4Z05pV1I4WGx4YmM2OHRWanNFS2cwMVpyU296T1VSaEtTTnZSMg?oc=5"
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "5199",
+   "type": "News",
+   "tags": [],
+   "text": "Hibiscus (5199): Mahkota Meridian Sdn Bhd commits to invest in Hibiscus Petroleum - Borneo Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmhHTzFyRnlzRWxaNkdjVHZ0ZFpJM1k1N1c2Ul94bHg2Zi1feThpc3VwRW1aNzU4V2tjNFZDaTBhTW5lenZ3ZWJkeHFqWWZHekh2S3hadm9PbUVpTW9tenZ3TUxfZkpaTEZJOENZQ2VrWHhWc2wwRUVyamhSVzVWOWFwWC11LXpEamptMU9OVGlfOElYTGRQR2F0Zw?oc=5"
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "5199",
+   "type": "News",
+   "tags": [],
+   "text": "Hibiscus (5199): A feather in Hibiscus’ cap - KLSE Screener",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzFXTC1lSzhWdFYya2wzWF84SmdrQU9OSkRjMnZrdndIUUkwa1BWRHJaUjQ1amFoX0Nnb1MyTnB6c21FZkU1cUE3WktaMWMzeDE1a2dfbUF0WlhhcWVCMjM1eVRtQlZfSjZjTjhCam1MV00wTkNwMkVnUWI4Xzd1cA?oc=5"
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "5285",
+   "type": "News",
+   "tags": [],
+   "text": "SD Guthrie (5285): SD Guthrie Targets Data Center Demand With Malaysian Plantation Land - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43TFZHaXlyZS04OUFyNDRFNGNyTlFWV0s3ZFFkZnpiXzhDd01femZXdFpEcUg5VVRkSzZOSFBxUmdicldVN2tVWG8yQVRXMzRNZjA5aWdJWkY?oc=5"
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "5285",
+   "type": "News",
+   "tags": [],
+   "text": "SD Guthrie (5285): SD Guthrie’s new CEO wants to turn palm oil land into data centers - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiWkFrSlE3bzN6T2FiRmdSNURlWTA4VWIyMWdkdXVLWTBBSjVHUXcteUhaWkZ2d21hSmFmT1JmWnpYZWV0dnYyel90UGRJVFYzNlBBWmw4VGM4cUtYdXFWWmtNUE9GVDZQcW5UbQ?oc=5"
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "5285",
+   "type": "News",
+   "tags": [],
+   "text": "SD Guthrie (5285): SD Guthrie stock pivots estate land toward industrial growth - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR1BrZFVOQzNPbUpCS1o0SEpHTENiRlBIOC1Hbjg0VkNFS1NhckhrYXBZN0lEMFgxdlZDR1JaY1hXSGFVb25VY0NFSDRFRzJBZ08tWU1td1d4b0pDNEU2YXoxMkNvaVVoV2xMYTkyYzVTMzBHQ2pCQ2w4ZDZ1cjJ4SVVmMDBsdmdsTnVpczc5dkd2Tzh2aWwydnJ5VUE0RFhOeURKTHpJb2NRUU9COXFJY2FPVFFwalFwWDhF?oc=5"
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "2089",
+   "type": "News",
+   "tags": [],
+   "text": "United Plantations (2089): United Plantations Bhd. Market Cap – MYX:UTDPLT - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yaHRzS2pCT2hUTk9TdjlVZEpDSjRFQjNtdjBrOWc1NWZWcjNadEJIYXRlTF9oYk91WVJ1SkFsOWtBUFBGTFV5MWdockNpRUZ1SWRxMHRZWU4tcG42NEZrOWZSSkREZW5pUVBEcFBWUTM1QUN1bnlWTQ?oc=5"
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "5031",
+   "type": "News",
+   "tags": [],
+   "text": "TIME dotCom (5031): Time Dotcom stock joins expanded FTSE Bursa Malaysia KLCI - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSGVCZW5MSUZCd2FPOFM1RXpDbUhuS2JLLU9iM0dGYnJDdk1PNHhqeEg3ZnE5NXVLRXhZbVBNTno3UFdTaVpqZW9CNUJvak1hbkZHT1dXdFRDaWlmcW5BV3NCMDU1cy1YeElpY1pNUkhMY1JOZi1aeURBMENYZ1c1X0dxeDJRNnN1aXpYU1lYTXl6VHB6REdmNFVYVHFFV0llTmFLSEh2N3p4UHF0MlNlX1RQMnZicUE?oc=5"
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "4863",
+   "type": "Volume",
+   "text": "Telekom Malaysia (4863): volume 17,245,400 is 3.5x the normal pace for this time of day (20-day avg 6,959,540/day). Price +0.14%."
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "4863",
+   "type": "News",
+   "tags": [],
+   "text": "Telekom Malaysia (4863): Telekom Malaysia Bhd. Market Cap – MYX:TM - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03Tjh1OU5jaDVRSTFlZ3N3WDJ2QnFuNVpWRWZrZ2xjSGxPSkJCZWxZZE42YnJBR2EzTTAxZDdoZWF6RzdHVXN1LURiZjUyN1pzNjdERkFsNndTYzFPSG5ic29wemc1QXRRd0YzQlpTRll3ZDA?oc=5"
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "4863",
+   "type": "News",
+   "tags": [],
+   "text": "Telekom Malaysia (4863): TM Stock’s Recent Price Correction Offers Compelling Entry Point - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaVhSdkNHalI5VzQxajRmTk5WRFF4alJXa2twX2hCSm9WLWhGY3RSeW5TZk9TSGpWMlRnZi1DdDhJWTRrOU1mUjZSWFpYNHJoZkh5OFFfMDQ3UU13RC1NcjR1NWtiWlFKM1pha1pmMmZhc3pOTlJvdFFRY193VUFSV25UYll6QVJxVWN3ekFGeGIwMFVrcXdnUVZ5MWR4VFVmZHNBR0pOVjJNYXZ5?oc=5"
+  },
+  {
+   "time_kl": "2026-12-23T15:01+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [],
+   "text": "Axiata (6888): Dialog Axiata PLC Market Cap – CSELK:DIAL.N0000 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRjBOY09xcmNBV053cF9qbnZuMmZZdGtTdXE5X2xjWFBXalRmaVR2VVZyYUVoU2ZBRGNKWnM0aHRlM3lGSXpUYWYtXzFNSlY4VVJDemtSVEFEeUZLcXgtenJ1QnYxZjMyWFIyeEJTeDdpa0k0QzF4R1lrRk1iaFZTaQ?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "7277",
+   "type": "News",
+   "tags": [],
+   "text": "Dialog Group (7277): Dialog Group stock enters FTSE Bursa Malaysia KLCI - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWoyY0ZEYll4bHQ0SHNsblFBcUhTaEZPZlRpc0I5cFlTcHYteVR5bDJkQjFMNnZTcGJ0bUdCclVCdEhUMWhuZlJrYTlUQVZERnJXaF9VMmtWb0lFRmhGMzJIWGNTaWdOLWdaWXhOX2ZzSld4akU0dXgybjlCNkRvcUVWd3NrUUhHd3JiS0swN0toRHBqT29wTGxBSHRrbDJBQ0duYU9IT2tPblNOWHc?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [
+    "Results"
+   ],
+   "text": "Yinson (7293): Yinson's shareholders bear losses per share despite RM115 million net profits - NST Online",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUmlYNHRDWVgyejNCNjk2RHNCR00xYjE3LWRmeXBUMGtmaEFHblpVLU9qUVZjMFN1V2lwTGxoYldlYVFKVnUyWmRKQzZ4YTlmOXdCYUxZNVlYWW5ndHRCMk9FZjdsX1I0Vi0zOHF0WkhxSzJNdU95cUJTZW90Yll2OExWNy0talB5LXVva2g4NlB0Ykg2LU02QlQ0MUN4SDFya0xVQzVJUDVZeXJCWVZqRGJOX2tBRHZIdUNLZk1BSdIBxAFBVV95cUxOOVlQXzF4N0hTTHJuV01iUmZpS2YxSnBXaTNLR2hBSThlcmdDT3N6QjNQOXFrVFM1cTdwVF9DRjhYeWxBbklhMVQ4YTJFb3VVUEtMa0lyamRXeWdQS05mRzVFYXhDOEN3N3JfZmloX2M2RXBVQnNVZXg4bzZSX0szcEdtY3E2aEthTXFIY002Z3pKdVMwanRWeHBrWmlCUFBGa3daNUNodm11aFA4VVZiT3g2OHdMeGtBeTl0Y0N2M2xTYkFo?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "5199",
+   "type": "News",
+   "tags": [],
+   "text": "Hibiscus (5199): Hibiscus pulls off a coup - The Edge Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oaHhMeVpSQU5iWXZ1Ti1aU19jVWNqZkFRRk85d2Q0UEtqdVF5LWRLZ2J2eUhZR0R1Y2FCRHB2cEJXX0o2bWxhMUVSakt1VzJx?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "5199",
+   "type": "News",
+   "tags": [],
+   "text": "Hibiscus (5199): Stock Picks: CPE Technology And Hibiscus Petroleum - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUnRsZ3ZZR19pazRuai1Hcm56OWw4am0xRy1hdS1iYThsR2J0Mzk2VXJaLWJZNzVYU0FKNDEyWVRZNmJwRmkzcTNaNm9EdFBDX0h5R19wV3RSSmdFbGU0d3VLdWJLalk3MTU0TU42TGJUTDFxRzA1MzFaZEp1cDExT3BMNXpKU0x6SjA4bnpNUUNrT1VoSUtHdWRn?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "5199",
+   "type": "News",
+   "tags": [],
+   "text": "Hibiscus (5199): A feather in Hibiscus’ cap - The Star",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQci13czdWVUpmVWFaWk9SY2NkRk5Qb2pPMW1Nc2RPM3dCVW91NC1GN2tZd0FQS2NMUEZCbzNoUGxvcll5X2dIYjNnMVllUGlUVHVBUjQxd3ZodmVjcVJrN1ZucnhaUy1SSFI1S2hOYTU5THZ0NVJaeXlZaEp2bEgyTUY1TzBmUG1ob3RXRXBFNA?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "5199",
+   "type": "News",
+   "tags": [],
+   "text": "Hibiscus (5199): Hibiscus Petroleum Berhad (HIBPF) Shareholder/Analyst Call - Slideshow - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUXJ4My1iMzFLX0czMmszWVhVdW5YV1JranJKTERLTG9uckJwdU9haGRwZ0wxX1lJdVpwbG04aUFoLTN2UTQyLTZTZFlvR0ZwZ1hYTG92UUY3N01SZVBLdllMb0NmcDVkcTh2Z19WeFZFNV9KTUVDa1VFa3NRaDhjbFNSSjU0RHAwY2tHdUp2ZGtQU0ZHb0NoVXJtVEtMVGxXcnZWbXNFQ2VlMEU?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "5199",
+   "type": "News",
+   "tags": [],
+   "text": "Hibiscus (5199): Hibiscus Petroleum Berhad (KLSE:HIBISCS) Stock Forecast & Analyst Predictions - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGFBeFQyRUZZUjZuTks5c1JSWTZxMUNaOG94T2M0OVBkdHNkTjFRWVBHVE1VUUx4enh4SFFqSlpIUFFteGZiZ0tFSmdmSDZWdlJWTW81MFh1TTkyLU5HaDJjTXBldDZDWWI5X2hULXN3T1dZSlZQOC16OU11WDhsdFVhZGRsc1p5bjVCRWFLcHdtcG9HUEE?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "5199",
+   "type": "News",
+   "tags": [],
+   "text": "Hibiscus (5199): BIA entry lifts Hibiscus prospects - The Star",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRVFzQmxfNGNfV0tMX3NQS1pOQk9uNWczQUNvXzhJNXZNT2JBWnhHSFptR2p4Y2hCSTVrelkxSUphNHlLVkIzSlFQUGZmYzNiLTF1R1YyUkpTdFFKcWk4c1NPYTBNbVZBVWVXOFpidHNWZEtWcUxObWktcnFPNENURFRQZWRpV3ltT2lzQ0JPa19FaGNXTXlBVEFrVQ?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "2445",
+   "type": "News",
+   "tags": [],
+   "text": "KLK (2445): JF Apex Securities Remains a Hold on Kuala Lumpur Kepong Bhd (KLKBF) - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT2pXRzJmOHB1MVZ4R3F0QkFEdXVqMHljRG5EMjRaRGlubnlkTDRtM2xQR294QlVCakpnb09QZVlxS24zWU5kazlzQ3ZBRUFFTWVhWmlqWk1SN2NSdUM5Z2lKcHFOZC1yNHdyZ0lmX1Ixa1p1NG1WdE4xaUxlZ2FiOEhxRWg2cXpMQlUyVjY0RmFaNDlXb3BqQ0t3ajdBc29mRF9Va0ZaQ2FJYXI2cmtSZ1BabkRLYTBGSGRVZGVpTGQxNHM4dUs1ZzdTRkVoOXEtVDNpNm5BbG5xWUZoblh5aWptMTR1bzg?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "6012",
+   "type": "News",
+   "tags": [],
+   "text": "Maxis (6012): maxis-grab-pokemobile-pokemon - CILISOS",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPejhoY3ktUU5ZaDc3YVZ1Ui0yZmtrM3c1SFNkZlBQTWtVS01VWUh3VHFIQi1jZjhhWDliblZGQzh2clJnUVJSaTZ0bG9faG53ODJsMlQwOFdfRGprNHI2Y0N2MTgwZzhFMkRacVB6WVZ1LXVRUmppNnM4WGJQcWQxLWRzbkhadkljUUd2ZTU1ZFNoMG1TRVBDZTlnRVdnYlhsWlNOSzZjcDdWU0xYRXo4cEpoSGJJd9IBuwFBVV95cUxPeC1QWHA2M0NGNUJTUnAzZXI5NHp1ZTdtaW1jUndCQU80WFFuZzh6clhta1M4OFAyV3kxU01RQy1ZaXlNQVVJSHNieUdOLXVyOWtYTVFQMGNiQ3VzVkJocGVJQlBDMkxpaDhNbXpRc3pDYkFzYjVyRXdnOWFoSTc2ZVFaSnRYN2duZXRGMmFUYkpaaUtraTNWZU5ybFQtNVVCYmRVX2F0aU1hckRjVEk1VlRyQUpTR3VkUklj?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "6947",
+   "type": "Price",
+   "text": "CelcomDigi (6947): +4.64% today, 2.4x its normal daily move (about 1.92%). Last RM 2.480."
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): CelcomDigi partners with KUSKOP to boost SME competitiveness - The Malaysian Reserve",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXFFUzdrU0RsZzcwNldKQ3Q1X1pMT2ZKUXBRcE1oMmhkUHN0RUZmNDV5ay1aekNiUFBLeXg5YlNUVFQyOXdzMzd1SVdRSnBJZWVua1lTYWx0SEsyLWxZUE92dXAyOUJxRHFNNS1DRmh3Z2k0MFpjQlZzQmxjY1cxR1IxZXlnVHNzSmszUmp1YV91bnhHMTZ1Y05Ja3M3cnhfOS1VOVVIVQ?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): CelcomDigi, ministry to strengthen SMEs - NST Online",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2J1eV8yZWlsejF5bWV1WDd1VDZaNWVCbUdpSE5tYlZNUzl4WFdJSGs0aXBaa3ExYVMtR1dNTDFqSzJjNU1sMmN6MkxDLWJvUy0zOG52RnlVd3JHbmJOSFJvNE1lNk9qdTJqVHB1VlRmVXNNLVpfTU1RZFplLWhfZ3lGUUQ2dXgyNTFiVmxJQ1hudkttbTFIQdIBngFBVV95cUxPT1JnOG9INm9vaVpCVXdtOWZsRmxhNGRQZVBtYy1YbGpTQ1BKTERxRXhiM2NQWFZnM0RLMWtDMUw4ZGFvLUFuTVN4UE5ablZQTzhHSkk3WEdROE5EQS1obW1ZR2pTeExOSHZneFM0RTJGTVo3YzJaOEM4T0M5N1U2RVVzMGRhd0dsc2FVZ09kcWZrRXUweEd5a2FjMkRYdw?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): CelcomDigi partners with KUSKOP to power up local SME capabilities - Nasi Lemak Tech",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZzRwRVJYclVURG13WjBuR3otQ0NkeHo1T0xhbXl2bXNISGdXblU4NHVfOUNDeFZFczllSnBmcXREYTdrclNfeERtUC1uUVBySnp4enNGMUg5aFlFSVhCUUJoaC1seFk2NGxrTkIzdHJCT3lBbFNyY1NaZW9mZm1LNlh4WQ?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [
+    "Analyst"
+   ],
+   "text": "Axiata (6888): Axiata, CIMB and plantation giants in the firing line as Indonesia faces MSCI downgrade risk - NST Online",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcXdWTDdhRGFMZUliWk0zdndFYi1FZFBZVmw4QjZWUXdwanJ2NURXcksyLUdwMUdONE5YR25fbWFRV3d4bTQ1bUNPcnpRZlktd2tDMExlb2JMYWxLS3FZOEg5ZjE1NEVJWHQ5ay1EX0VXN1RBZGVZTnE3aUM1OGp6ck9JTVBmOUxObXNrWWlQYzBLNlVpRWZNWTlicnFpU3BQTnZHaHYzRHUtNWV2SThwc2Jfc1ZJQnVTc2hv0gHAAUFVX3lxTE1tNUhJX0RRQjlTN09QbzZLVW5GRVAtQ04xYk9KaVEzQXdqVWFhR1d6cW9VRFdTYmFzd2JqTjA0aE9fN1BRWkxwMTdsRHFReWVtUjgxdF9sNHVVdmNEa3ZLRndMNTZFUndEZ2ljODdtU3JxQWZLeVJ2NVFTYXVyNVRMNHE2ZTllNGExb1BLM3pMMk1BVmFHd0FXalMyTWJPOVlaUnhxME5lSXVnUHlfR2dKX0h2Z3pCUXUzcXdIZmJGMQ?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [
+    "Dealings"
+   ],
+   "text": "Axiata (6888): Insider Moves: Bermaz Auto Bhd, Greatech Technology Bhd, Bertam Alliance Bhd, IOIPG Malaysia Real Estate Investment Trust, Axiata Group Bhd, SP Setia Bhd - The Edge Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Ya2RKdzAyVVJFc2pXYjNrMXdiMHdKMWpEUnM2RGRUcjhucnVESGtjVXRCQU1PdTl6QTdQSjBFQnk0dElMNFY3VHZBdkRaMkxV?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [
+    "Deal/Contract"
+   ],
+   "text": "Axiata (6888): Robi Axiata Secures 900MHz Spectrum for Tk 239 Crore - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zZGpieVA3U25ndkVoR2pyWVZVR3pVTUYxaS1WR1o3TE1EZ0dNc2h1dmdHWW9JblVKUldpVFBGOTVLVkJlQklZeFZ0S3QyR2ZqbzRScVN1YW5EOGx5dUhGN0F6c2lSMnhialhqTFlEVF8?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [],
+   "text": "Axiata (6888): Smart Axiata and WorldBridge Group Forge Strategic Partnership to Advance Digital Connectivity Across Cambodia - Cambodia Investment Review",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOajI3V0g2UFRUT0RZLW5vVUJIaFNpUzdweDlzbUJXVUl4ck1QTVhtZ0stQlFGLTJwYmpUTDBLcDFyeXdTVGYtQ0lJV0FfVVBaZnpQSEhjRVRxOVFyMlBpbG1HTnZHaVU5NElEbGFiUVhSak9qall4RFlabUw0UzZISkxuZ3RNVUVNNlRoR3hSTUQ5OXBweGxVMHg2ZW5ocGhkQ3Jwbm1nVS1pVWtDMmRsQXM0eG1GUG1rX1ZhVjY2NUlKWEhNX3E2YXlxTUdyUElaaVo3Yl9fTXRNbTk0VElnRGF3ckdPNmFZNFRYaXNKZUo?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [
+    "Deal/Contract"
+   ],
+   "text": "Axiata (6888): Robi Axiata wins BBR Corporate Award 2025 in telecom category - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeWNhaEpvd0NXUFR5YWJneDhQaXFZbnZJZUNnOExyVHkxV0dLRWRKQTFmMjVybGVLS1owRWoycVM2a3R6alpuenNSQXNBNmxUUngzQ1Q5dkFkZXE1M3A0RWZuTXlFcjBUcXRreEdmMFkzdzZTMkdndzQ5MFlsdXJMaExwUWRvbG1Ldmw1Q1YyelZ6Zw?oc=5"
+  },
+  {
+   "time_kl": "2026-12-22T15:27+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [],
+   "text": "Axiata (6888): Axiata sold Ncell as it would pass to government ownership in 6 years: Gokul Baskota - TechPana",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tZ2dpTEl0V2FnUEV6Mlg2R1BvWUlqUTZCQl9hZXNCb2FjMWNYME9rY1ppRHo1MDMzbW9IQndUcDA3Wmo4RGxBQ2l3NDYtQUdqN1VOeU16bFktUVVpbFhEXzFIbHZ3LXlLOUJ0LTFBaEtwZmJqSFcw?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "5141",
+   "type": "News",
+   "tags": [],
+   "text": "Dayang (5141): Dayang unit Perdana Petroleum completes sale of two older vessels - Borneo Post",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBMZWZ6ZnpTOUpheWZFTFNxcXV1emdva2twaXVPck0zUTE5T0Y2OWdRYXFfR2RHTnp6bC1NQkFfdTVaUWdQY1A3MUR5eERiVUNrQm9TTUFaQVNvZ3VfbTU4NU13cTd5NDRubkNwY1VHN3Eza1dFdzhzYkEyY3dxTFVsMk1PaWdiS3NHMERLaHhtMHU2OERJYWZHQ1duWWkzLVdhT2luemtKeWc?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "7277",
+   "type": "Price",
+   "text": "Dialog Group (7277): +3.83% today, 2.5x its normal daily move (about 1.54%). Last RM 1.900."
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [],
+   "text": "Yinson (7293): Yinson's upside capped by privatisation offer as financing costs bite — analysts - The Edge Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51TFJJT0lpRkptTEdSS3I5Q2c4VHc5TFpFc3IwcXVYRVE5TFNzcVdvd0ZfUS1JNF9pVHVBVDBjTXd3RGhCRG1ZMnRrUnVaNkh2?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [],
+   "text": "Yinson (7293): MISC, joint offerors lower Yinson takeover offer to RM2.49 per share - The Star",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN1BaOWFxZXh2S2FrYzFjUklzWjk3RXZ3N0YtU1JqT0JkWnFkdVl3VWNKbFhBMHprWlYwcVdJNjhCenJiSGxEZDdrWFBZSUFvZ2JhQ1EyOVhzR0lmdTR2UmVSNDhNUkRtYm5QU3Rud3hFelctRFNHNFBIV3NlejdOc3U0TDRldjJoTlIyaXd0NWhzRms3QWFiOE9fTWJlRUlYQXhkMFV2QXc0ek1Famp3ZEFONTFfOGg2QVJWWnBGZW96cWlrMXc?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [
+    "Dividend"
+   ],
+   "text": "Yinson (7293): MISC-led consortium cuts Yinson privatisation offer to RM2.49 per share after dividend declaration - The Malaysian Reserve",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa3Z1SFZWOEJjSGpQQ2dvNUJNOXVpUDl2WHFrTEdWcXpiRUVJMmw2RXFqWkwtU01QUnUzUFR4NzU3TUc1YWVOOTNLTHFzaEtKZnRmRW9YeEV4aGN4Q1p1TGtlQVItMEtLQkprVUp5TXhYRTRJV1ZDR1M2WlRwN3lFclJQOTdZRnJ5aGZJN3o0S1hRVEpEMmdRYW1wVGt3aldIcU14WGdkRUgzRTRRMVdKTWs5UU1hRlhnQV84YmVTdHJrUGNFMzN5OGNvbzJpV3NHS1dJZGk0bGZEZw?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [
+    "Dividend"
+   ],
+   "text": "Yinson (7293): Yinson takeover offer trimmed to RM2.49 after one sen dividend - NST Online",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGlSYndvcWxfNzh1UjVDQTVsNFlaU2drWlBXTjdsNGpGMHVlSHRVYzBjTHU3Tm5HZHdYSXlmV05lNGR5dHJpbGEySWxLSjBaOGVybjBPNS1rM0owajVjRy1McFI4c1ppYUQzdC1LS1MwR25GVW8xOVp1NUZQQkRVU09GLUE4NkIteGc5SUw5dXQ2bXFxRldxbEN1TE53bnFkb2lWcWsyWk9TLXJYWE93S1FSckJLaDDSAbwBQVVfeXFMT2plYlZKRVp1cjNRV1prVkY0cmZoM3ZkRGROV3d2Vi1mOWNsZlRrbVN1QnNrQ3hkcENDbzlVZW4yck9faUlzMFRVOF9iQkNGcWdYZy1YSUJMU2hncmdoMHd2ZHhwZ3I3OWRhUTV5MXhZUUJoZTVvQlMzRC13SC1WM0ZaMktvNjVtNlBmbXJ5SThUZmVkQjE1VnBrUkdaRl92dGZhNXJDaFBoYTg2SmJPdkZDMG1TSmVxNVc2SVg?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [
+    "Dividend"
+   ],
+   "text": "Yinson (7293): Yinson privatisation offer price adjusted to RM2.49 after new one sen dividend announcement - The Edge Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vdjRjOEhQUjRVYWdWcjJNcU4zY3puMkhvdDhtbExucHFtLVdYVmVFa0hQd1hxVWlFMl9nMC13Z01RQnVldGRXSlU2M3IyM280?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [],
+   "text": "Yinson (7293): Borrowing for Yinson deal could preserve MISC’s cash reserves, says economist - Free Malaysia Today",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQjlJS3JNOG90SDdCTkhVanlFRW1RdnJNYzB0TmItQmZjcVlqMzh4dGdGRjcxWWxuelhoVV9ST251QW5SdEJodGJMak9QTUtJRUN4VGF1OXhmMFBadDFCSU5TS0syNmhUTFlOZ20tSUtzYTlWb1BVaHJtSGRELW03QllTdHV2a2xyY3RLeGZqRVFQa2RjczFDbUdueU5pLWt6cXI5bFEzRU5QVVl1SDRobzdaRDBLXzVNWHBwZmR0WW0yenNaUEFwa3NjellVanpKTG9J?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "7293",
+   "type": "News",
+   "tags": [],
+   "text": "Yinson (7293): Yinson Obtains High Court To Convene Shareholders' Meeting To Vote For Proposed Takeover - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdmM3RjBYdzRvOHQ1VjVidU4wVlBLTlIxbTZPN1gzeUk1OVJpSFpCVFBSSUE4TW8wb2t0V3lxM242WUZrNHU5RmxMbkxrSnFMRGFhZk5hd1J2aTczenhCblhlYktQYjQ4cHVPd1VMRFJNdnFJX0doTDF0ZC1scld2a1MzOHNWOUkxWHBFZTIwUEszVF9QOGhjTUJJWVM1RUh3WFpPWTNKSExjOFNleWVCZ19sTVdtdUVTeWFEakd3VC01SFRRVks1d3lUZEw?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "5199",
+   "type": "News",
+   "tags": [],
+   "text": "Hibiscus (5199): Hibiscus soars as Brunei wealth fund eyes 25% stake - Free Malaysia Today",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDJqSXY4M1VWLVB1VlF1Tl9vN1BjelpfQ0dCZ0RqTjAxSzFRZndvYXN2d1dLdlZxMzF5dnpaNmptdGhOT3hvNEVjbWF2VHIyVVM5SVllU2NoSWpIRDZfd2VsLWxPLUlrdVZtQVpBWkQxN3h6dnY3WUNUVXBIMklGTzNGUGUyaC02NHZQdDVDcnpIanVkb2xwekxGempKTnBXSExIN0k0X0VBMFZma3gwSlV6NA?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "5285",
+   "type": "News",
+   "tags": [],
+   "text": "SD Guthrie (5285): Stock Picks: SD Guthrie And NationGate Holdings - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUxUekk0cjNrWi1RNFY0Y2JMdXQyclVlc1NJMzAxV1EzZ19HN1Rlbzdtc0VZbEUwYlREaTZRMFJtZjJqVkVtQkNfSTJEV044N2hsV3JHYm51V2IwSHlGekZuR3FIaXI1QmhQTm02U2Z0NzU3Z0VfSFl4STNFQ3RqNVNFbG5yYUtEZlRJT2x6TXQ5a2ZuNHc?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "5285",
+   "type": "News",
+   "tags": [
+    "Dividend"
+   ],
+   "text": "SD Guthrie (5285): SD Guthrie's surprise dividend signals confidence in cash flow, says CIMB - NST Online",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84Q1FKN2hLUTdsYnRFMjJ4Ry1yMklKWDlXLWNIQlVCa3JGZ2RaZDA4Z25tZEFTaDlYNlpKYXVVRXFlUi1mYXZ2MFFGYUhmMXMtTUtvVV9FNFd5YXVlSkNVN1VJR0R3M0RtWTd2WmJjWEhuNExEZG94THhLZzZiamM?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "1961",
+   "type": "News",
+   "tags": [],
+   "text": "IOI Corp (1961): Brokers Digest: Local Equities - Bursa Malaysia Bhd, IOI Corp Bhd, Misc Bhd, DKSH Holdings (Malaysia) Bhd - KLSE Screener",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbnVYZG16b1pTZmZNWFBqWEZIQUNRMElSS0Y4UVB5Ykc1aWluRjlMemNHWkdKTzJCY0tkZ19WVDRtRDN6bEZ2cW9iUmZjd3ZVcnQ5WWFRRzBlaTctRXZ4OGIzVTYxSWpLSE5sb2sxREVlaTd3WFcwckdRbTltOHhpN3hpeGZOeXZuOTNsWWxiQmtiOXV5Q1VrWXAzZ2ZDdzNwbjlxbUI5a09BMDY0UVpOWkJXN1VKVWhMM1hiLVNqaHpHRERKM2diem85eFlIaU1KUUo4a1VUbENWODZwMDNKeg?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "1961",
+   "type": "News",
+   "tags": [],
+   "text": "IOI Corp (1961): IOI Properties selloff a gross mispricing, says HLIB - Free Malaysia Today",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdEdmd0toczFPZzdsenN2M282MGRYdG1KaFNDQV9LNEg1aHNFQzN4OHV2dVhVT0lyUVVlV1duMkxCUUdCbGRMMTVZdWJZOGVjZHRJMFJ4R29mVHRLd2daTHdsZ2pDaVgwQ0gzNkxFUXBhVVdlQjJoSE51ZG5tdG5Rc21TZ003czlqV09hanhlZExsMEZUcnE5NXV5aWt2NGQxdERrUXNyOVN6R3pEYlZyOEhGc1VmZw?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "2445",
+   "type": "News",
+   "tags": [],
+   "text": "KLK (2445): Malaysian Pacific Industries Leads Gainers While Kuala Lumpur Kepong Slips - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVUJDVDl4WFdQODdIc3ZvdlcxelN3V1BUNWY1OHBBUC1HZVBpcWtVdGRud0dkbHdrYnVFRmUzOEZGV1hqQ3RtTVdseEpmMGRrclQyY2lSVzN2LTF4ckxUUzhPN05MelR6aEpkeHV5MXVNY2F0UTgtU3QybzFxbmZGbXp1U3hvRjYtSjJQZlVEODR0YzF1Z2Y1WDRHT1lZbFhFZWlYeHhCcWg0VVNGNkFvSWtmRklFbU5EYVVB?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "5126",
+   "type": "News",
+   "tags": [],
+   "text": "Sarawak Oil Palms (5126): SOP And NSJA Foster Closer Ties - Sarawak Tribune",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TM19SZU4wVUhhblVTVm1NYmU5eGhjdFpOOXF4SHZPTUZNV0htS2xkeldsa0lFTTBkX3lsM0NXNGhnNE9yaWMtOU9IUWc5T0thd2I1ZE5vQmhid0lWMmk3RWNxbnNxOWJsUTFCZ3ljd1g?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "9059",
+   "type": "News",
+   "tags": [],
+   "text": "TSH Resources (9059): TSH Issues 2 Million Consideration Shares for Auld Alliance Asset Purchase - www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUlZzNEpMM21wVTRwUkUzYXk4ZnVzaVBVV2M3ejBmd1hZQ3dlVTlvMjZONDVJaDRXOFFIRFF1czFralRwSWNGTTdCemNPeVZaR0wtRUtXbFRoZnNjRy15RTdUMlJPeTBXd2RKajYxVURvMk5Qd3RaZ2d0QXQ2MWhOdkxHaGRuWDgtWVR2cXprS3J4OWxIM0lpUnFTSFlvS2pXbWUyMWZCeFp5TlNwb2s5UFJ5UUFYTlE2ZlVMd0xFT2lBZEdmWXc?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "4863",
+   "type": "News",
+   "tags": [],
+   "text": "Telekom Malaysia (4863): TM to acquire Menara TM, with plans to transform landmark into digital hub - Digital News Asia",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb3VyWllNSEtpVjJnWkljTVZQbUFsSkxxY0tvMVk2VERGZjV2MkYwcldUelV4UmpRSkIzVUZHVVBfRHEtRzJCOHlwSjZObWx4UXVfRzdRTXlTZEhLejRZMmgwUDAwdkpfNTQ2QjdoSV9RdXItaXNYNjRCZ09hWl9xMloxX1ZpVFpJeExPcHFwZUg4TURDVThHOWRmNUZ0VlU?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "4863",
+   "type": "News",
+   "tags": [],
+   "text": "Telekom Malaysia (4863): Fruit shop owner, two workers jailed, fined RM17,500 for attempting to steal TM cables - NST Online",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWlfWlN5cVdWLUVQWW5kNnNvSVpJZnZnYmFpaUU4T3dfVXhwUTcwWGNhNzhBbnhaR3BRNHZTR2hCUUtpcWd4QWVubUx0Nld2NVNIWUhuaGIwaXkwc0lMS3A3NHhkb05mWXJkaG10QXRHd1ZNbGFBYTNvSHI0bW93Rm1xLTh0d0JocmMtSzNYOTRxYUdvSGdLYi04SUpXVHQxNkhNRFJZa2ttQ2ZvTmk4OF9PNUFhTkk4aS1pN3Z2UdIBxAFBVV95cUxQZE1fMXdfYk1PaGZ2OUZnUkFYa2xwWmQ2RHJOcm9XYXNIMkh1NGs5RmVHanduU2Y4djQ1aFVVWVNLWVluckZRMmJtbkk4c2IySDRvaklvRU5zbFB5QWdjcm93cGNwajI5SW5rZTBQaHpkZ1hfT2tzQXAzeHdYZ1RzZ3VFeEt3RFJNTlZYS3lMejBHX2dKcGZSQ2h5V0U4SlF6U1FYQzZCRFlPWk1DRFJKSVlyWlN4Q2VNbDhlRmpIUHdoWHJn?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "4863",
+   "type": "News",
+   "tags": [
+    "Deal/Contract"
+   ],
+   "text": "Telekom Malaysia (4863): TM Tech Secures RM2.7 Billion SALAM Project to Bridge Digital Divide Between Peninsular and East Malaysia - Vocal",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWZ3WF9yQkpUY0NmaXpSaVBXVmRsSS1YcG5hSmprX3kxQllmRGFidUluMzk2MWhyTGNIeG16MkFUOGJrSERNNnNGVm8tYTFoYmdWMkttcTlTc1pPUjYzZElwSEF4ZDVHY014MnN3amU5V1NoRUE1SDZFX2s5MkVPVXJUa0NkNjRlTDlZNTlWOG1GNWFEZDM4cTRvZ2dHU2l1MnZPNXRqTmdXdWFzTGhwbFBfWGJlb01zOUhNQ1VleGpYV3JUT3c?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6012",
+   "type": "News",
+   "tags": [
+    "Deal/Contract"
+   ],
+   "text": "Maxis (6012): Maxis-U Mobile merger could reignite 5G regulatory concerns - NST Online",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQazNNc25LSEFRYWdQYWNyNWdfME9ralRtZFZLdlI1RVgzbDVHUHZPUVBsd0hVOGJGeDR2aVo1b19qaTk4aUhqR2dsZ084dmdvTlBGM2M0bG1rTFNfRFBMZUlhQjlNNHNvUmFKNnU1MkQza0loVUNyMGxBNHNvTk95bW1GVFN2dnNrSEpyOGw3WGlmbXN6RkYxWVZQckR2QTFieFdXWXRZZ1dQWU9YSEQ0dFZrN24xS0Qw0gG-AUFVX3lxTE5raGVPUVA0ZE0ybWJ1bml4ODQ5N1kwNVp1N0Nmd2JvdjV5SUdOdGllbEJKZkhpMWRrd2YzWEZ0eFV5R0hIY1B1LUx5T3VzR0FSWkwtMUIza29PYzFaODVPNVA3N09fZ3M0S0xKa0FZejlQVFZpanNVOWpkTW5JUk5WR2U4RktMTDBwa1VWNzZGNjh0X3RzWVRocVVoX2F3d3RiUE8wUmRXYkFGSDNBZUNEVkpMZFBpdkFzT3JseXc?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6012",
+   "type": "News",
+   "tags": [
+    "Dividend",
+    "Deal/Contract"
+   ],
+   "text": "Maxis (6012): A Maxis-U Mobile merger could strain telco cash flows and dividends — PublicInvest - The Edge Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3YjVhalZwaTZXMHhadTVkOEpZclNoajl5WTJnYUxjUkN6M3RlMFR2SHhDRDl3RTg3NXlNa1JvYmQwLURPQjFjQktidjR3Vm1W?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): CelcomDigi brings AI assistant to 20 million customers through AWS collaboration - Digital News Asia",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSW1ISFJHSFNoYUhsY0M4TXczRnIzeFZwTTRYWXdqWFZVbHNFWDd1ZWF3b3U2NGc0QW9POGtuem42X3BJLUQ5OFJwWkpKM0J3X2NGRTBCMXJlbk96UkNiTENjSndzLVBmY3NGZTVCSzE2TldyLWdsSEtfRFZxY2d6QThlVzU5SElmUmg5WGljTnZFanBORGdSWUVqOVBDbzU5U3laTzZ5eDhsOEoyTktTZ2J1Z1lUV2R6YUE?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): CelcomDigi turns to AI to unlock growth beyond telco business - NST Online",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzQyc2ZaZXpzMldRNXVaZ0puREdjM0ZWSFdjdEVHeEljdEZhODgzenJESmFVeVJ3MndJV29FTnRNUEZBOEc3bHBDVHVOdEdJTnNGN285QUl0ei1MS2RQUWpzcWlmM2xtcFZLcV9ZMmg1R3YxSXk0R0hTRmszTnJzRm12Vk1tMlF6eFh5QXRMSzFuUTNvX1NwdWZQNzVHTWxrUzhhODNQOXN2R0g0MEhQaEdBNNIBuAFBVV95cUxQM2RqdjZjWE83QnQxWWpvcno0QVZENk5WTnRCelRKWWJ2cjJvMkJZVXZfeFlOYnQ5bmJOX1BFbjd3dmFHblNTaVRZdXRwWUdwZTd2WVVsWXZsWmdHSjNheWdqcUdDVlAwR255QzJjeFdTT1JYT0xvcnNPTE9WZXQ0MXRScGV5a2h3ZTd4V0g1UjhjUlN5Q2dZQWV0blY3QVFPWUltV3ZNUW5fZkpRbGFqVmJQNk9TMVRN?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): CelcomDigi Brings AWS AI Assistant to Malaysian Subscribers - Telecom Review Asia",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXzZHWm1GUEZSMzdaWmQwb2tsTkJnRUFxbXRnY1dUVkJjYkRteVZOQVB1MlQ1VF9xNEd3VWg1V3RPNVpIQWRYTjNrNVR3UmZCQWpEajZVZU1IcFJkZWsydWQ0eVVGR3Y3NVY4RE9aV3ZmSE03bzRrSTFUX0N6WTYtR3hDc1lPMXVnR3dPUGZyVDRZMWVGUTJOWUx0VDhLRzR4NTRjZmN2NTU3cmNTT0stOXJ5RVJBMllfZFJr?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): CelcomDigi Opens Free AWS Quick Plus AI Access To 20 Million Customers - PenangToday",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb2FGVW4xaWN6ZzRmQkFfU3VGLWpvSFpLajIyTGhDdm5DSWRWQV9Xem1CZkFSZjNKaTlrYmt0QTFSdENmQWJXLUMzek1ROXdfVHhCUmU0eklfYUtDRDNwYXI4VFcyN3N6bHUxcnR4RVdmQlQ2NDFmc0pDek1jY1NNXzlpZDhTTC1FU3FPcTBaYnhHOVRfOG96a3VOdVZjcHowcjhRc2tEZzh2T09OQ2c?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): CelcomDigi Offers Its Subscribers Free 3-Month Access To AWS Quick Plus AI Assistant - Pokde.Net",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95Q09hUEUxaVduTVRqdHRlM2NqR1RXSnRFczRWTFM4MzRUTDhzbEJlWG02dldsMUI5QXZsYk5rakVSNGJyYlROZFN5bVlPejdlY1hvc1dOcE1lam5ONzIwdFp1RVIwdmVNeXpaVWhCZm1IV2ZmR1VDUUdCRQ?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): CelcomDigi, Mah Sing team up on Malaysia digital sites - DataCenterNews Asia Pacific",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR0p0ZFZDWi1MdmhsVVktZkRtLTBBR1ZMVVRwSjMyWmxSOFo2UkxWa3cwWEUxVmlxUWhiLUg2SDRXTmRRZUJsUFJCeW9xM1VNanhXMWkxOHFHd0FuOURPdUdaTEl5bnZTWnJwbGdGZzViWWNFLXlZTG1fSnBjOHh4QVRlUThxY1VkODJXck5oMGI?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6947",
+   "type": "News",
+   "tags": [],
+   "text": "CelcomDigi (6947): AWS Quick Plus Malaysia: Free on CelcomDigi for 3 Months, Then What? - Newswav",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeHNBbUVxNWg3TTFaUjZUMW93YmJDcXo5QlR1Z3VmOUUwa1JKV1pkV2VlcjN6OERBY2gwdjlvczlmVDZpSzAtbEw2VFAtaGdidl80VVI2RThOUHdkbWphS1kzQURSSnZWakp4MWNZUEhiNEQ2STc1eHA4RnVNZEx0d1lJTXNPQkczRktmejFDQWdLeDNzRFBqUVBvQlBmcE0ybG5Bd2U4dXk1QQ?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [],
+   "text": "Axiata (6888): Dialog Axiata launches HBO Max on Dialog Play platform - Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSnFSZE1FZ0Q5NnA5dnRlZTZNU0ZtdFRrbThZNlM3al9SVnE1UTB4ZmVKZUR0Sl8xMnRtRTNIUXdfUzd4UzM0UmQzYlh4S015aXZzclRUMGYtM3hBLWY3MjlJMVcwU1h4M2tucXlkemMtZzlMX1hpdkpEVVlHcDY0X0h3enV4YkpxRExVa1hiS0VYbm1HcDZoVjlOVTFTZw?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [
+    "Analyst"
+   ],
+   "text": "Axiata (6888): Axiata, CIMB and plantation giants in the firing line as Indonesia faces MSCI downgrade risk - NST Online",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLUhEaVh3U21PcmtJNElKOEM3OGNCMnVWZThmUWxvZUNRb2puSFdtTGhEcjNBYy1fLUo3QXBWdUtvR0lxUHc3TjlXRWt3X216YV84WGhmeV9LY0ZsNkZvZm9KQ2JROGJEZm9rajA1Wmp4M19yWWJvT3gxRVVnZ1A3VGRDemdhakYyZzNMT00zMl96SGQzU2xOY1IydmpSWWRWNUQ1UEdPQ09XSE1QYUdYN0xZMV9QY2hSVkFZT3Byc0dTLVJSbG5fMzFrZEhTd9IBwAFBVV95cUxNbTVISV9EUUI5UzdPUG82S1VuRkVQLUNOMWJPSmlRM0F3alVhYUdXenFvVURXU2Jhc3diak4wNGhPXzdQUVpMcDE3bERxUXllbVI4MXRfbDR1VXZjRGt2S0Z3TDU2RVJ3RGdpYzg3bVNycUFmS3lSdjVRU2F1cjVUTDRxNmU5ZTRhMW9QSzN6TDJNQVZhR3dBV2pTMk1iTzlZWlJ4cTBOZUl1Z1B5X0dnSl9Idmd6QlF1M3F3SGZiRjE?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [],
+   "text": "Axiata (6888): Malaysia Closing Bell on Dec 17 | AXIATA Was the Top Gainer of FBM KLCI - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTWlmYmdTYl82R2gtTy1VaUJNUGIxYW9VeVlhcUhlX2xOaDFVSkFjd2hnYzZfa3p4Ylh2WVJIamZtQXJMaXFBcWNhSnlmTVVmZ2lVMHJ5cFdSaTBjX2JIZGpHam9SVm85NHBlTDJXazFnakh1djZwSjlKa1k4TFNUZGpvVzBkcmxEdnBlSkFkRFdQVmdHZGNZblpB?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [],
+   "text": "Axiata (6888): Dialog Axiata brings vivo V80 5G smartphone to Sri Lanka - Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzdUM2hhN2lFczFJTzA2eXlzZWhtSVBHMmxHMkdTN3FnZnpCLXRERElUX2Q5TWJuYlg2MFl5Mk0xN2FQOVBKdW83dXdwNVp4ZUp6SjlrR2ZEZTgwdFY4SEx0ZjVJX3RoS3hmdzF5SEl2WXRJTjZaeFRYcGNFeGVYVDFlZUJrRW1aZmg5RGV3SEhKNFdoRm9sNUJvUHNJVElP?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [],
+   "text": "Axiata (6888): Stock Today: Axiata Holds Steady After Unveiling RM2.2 Billion Edotco Exercise - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSmVzM2R6UGpwTXhteVJYbzRCVkN6WFFCRG5LQjByYmhXOTRaQ2lQVFFvT2V3aDNUSlV3ZXdzNm9jZDYxWFZQdmc5MFdjQnVOYmo1NGFsRWp2UFozVHNyTWRPeEhVaXpDTWZkTTZGbFh2Sk1PX0xtVE8ybTM5VDFZZXlHeTluX2QzNE5INTBpOENtaDlRem5qTGNUWlMyaXZtTHpHc3I4Yms?oc=5"
+  },
+  {
+   "time_kl": "2026-12-21T15:04+08:00",
+   "code": "6888",
+   "type": "News",
+   "tags": [],
+   "text": "Axiata (6888): Satishlal Acharya, the Chairman of the Ncell Board, now holds the status of merely a representative of Axiata, not its owner! - TechPana",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdVpoMzhEekJMeTlHeHNHUWN6d1RzMXNKejV5WGRyYzZGWE1iSmh2WUQzcHB0dlAxTnJvYWJvOGhTYUJjRTVyNFRpd3E2cUJrUzdoc3RMVHh5M1FCZ29XVjNNa3cyYlJrUW5XT3REMzk5a0s0NnJhZlpOZGpXa29tVzN5SzlhWmdXU3dRdURBdVZiZTVfclRsQmh5blJFaU9kcWc?oc=5"
+  }
+ ]
+}
